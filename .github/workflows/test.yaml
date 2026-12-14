@@ -9,11 +9,15 @@ on:
 jobs:
   test:
     runs-on: [ubuntu-large]
-    container:
-      image: ghcr.io/cirruslabs/flutter:${{ vars.FLUTTER_VERSION }}
 
     steps:
       - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ vars.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
 
       - run: flutter --version
       - run: flutter pub get
