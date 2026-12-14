@@ -36,17 +36,9 @@ class NetworkList extends StatelessWidget {
             },
             child: ProvisioningListItem(
               textString: network.ssid,
-              leading: Icon(
-                signalToIcon(network.signal),
-                size: 24.0,
-                color: Theme.of(context).colorScheme.onSurface,
-              ),
+              leading: Icon(signalToIcon(network.signal), size: 24.0, color: Theme.of(context).colorScheme.onSurface),
               add: false,
-              trailing: Icon(
-                securityToIcon(network.security),
-                size: 20.0,
-                color: Theme.of(context).colorScheme.onSurface,
-              ),
+              trailing: Icon(securityToIcon(network.security), size: 20.0, color: Theme.of(context).colorScheme.onSurface),
             ),
           );
         },

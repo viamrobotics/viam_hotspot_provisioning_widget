@@ -4,11 +4,7 @@ class PasswordFieldWidget extends StatelessWidget {
   final PasswordInputViewModel viewModel;
   final VoidCallback onSubmit;
 
-  const PasswordFieldWidget({
-    super.key,
-    required this.viewModel,
-    required this.onSubmit,
-  });
+  const PasswordFieldWidget({super.key, required this.viewModel, required this.onSubmit});
 
   @override
   Widget build(BuildContext context) {
@@ -20,11 +16,7 @@ class PasswordFieldWidget extends StatelessWidget {
           padding: EdgeInsets.fromLTRB(16.0, 16.0, 0.0, 12.0),
           child: Text(
             "Password",
-            style: TextStyle(
-              fontWeight: FontWeight.bold,
-              fontSize: 16.0,
-              color: Theme.of(context).colorScheme.onSurface,
-            ),
+            style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16.0, color: Theme.of(context).colorScheme.onSurface),
           ),
         ),
         Padding(
@@ -39,10 +31,7 @@ class PasswordFieldWidget extends StatelessWidget {
               focusedBorder: border,
               border: border,
               suffixIcon: IconButton(
-                icon: Icon(
-                  viewModel.obscureText ? Icons.visibility_off : Icons.visibility,
-                  color: Theme.of(context).colorScheme.onSurface,
-                ),
+                icon: Icon(viewModel.obscureText ? Icons.visibility_off : Icons.visibility, color: Theme.of(context).colorScheme.onSurface),
                 onPressed: () => viewModel.toggleObscureText(),
               ),
             ),

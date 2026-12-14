@@ -26,7 +26,7 @@ class HotspotProvisioningFlow extends StatefulWidget {
     this.robotConfig, // optional, for replacing hardware
   });
 
-// Static method to push this flow and get a result
+  // Static method to push this flow and get a result
   static Future<HotspotProvisioningResult?> show(
     BuildContext context, {
     required Robot robot,
@@ -131,54 +131,53 @@ class _HotspotProvisioningFlowState extends State<HotspotProvisioningFlow> {
         ChangeNotifierProvider.value(value: _viewModel.networkSelectionViewModel),
         ChangeNotifierProvider.value(value: _viewModel.passwordInputViewModel),
       ],
-      child: Consumer<HotspotProvisioningFlowViewModel>(builder: (context, viewModel, _) {
-        return PageView(
-          controller: _pageController,
-          physics: const NeverScrollableScrollPhysics(),
-          children: [
-            if (widget.promptForCredentials)
-              HotspotCredentialsInputScreen(
-                viewModel: viewModel.hotspotCredentialsInputViewModel,
+      child: Consumer<HotspotProvisioningFlowViewModel>(
+        builder: (context, viewModel, _) {
+          return PageView(
+            controller: _pageController,
+            physics: const NeverScrollableScrollPhysics(),
+            children: [
+              if (widget.promptForCredentials)
+                HotspotCredentialsInputScreen(viewModel: viewModel.hotspotCredentialsInputViewModel, onBack: _goToPreviousPage),
+              ConnectHotspotPrefixScreen(
                 onBack: _goToPreviousPage,
-              ),
-            ConnectHotspotPrefixScreen(
-              onBack: _goToPreviousPage,
-              viewModel: viewModel.connectHotspotPrefixViewModel ??= ConnectHotspotPrefixViewModel(
-                hotspotPrefix: viewModel.hotspotPrefix,
-                hotspotPassword: viewModel.hotspotPassword,
-                onNavigateToNetworkSelection: () {
-                  viewModel.navigateToNextPage();
-                },
-                repository: HotspotProvisioningRepository(
-                  viam: widget.viam,
-                  pluginWifiConnectService: _pluginWifiConnectService,
-                  permissionService: _permissionService,
+                viewModel: viewModel.connectHotspotPrefixViewModel ??= ConnectHotspotPrefixViewModel(
+                  hotspotPrefix: viewModel.hotspotPrefix,
+                  hotspotPassword: viewModel.hotspotPassword,
+                  onNavigateToNetworkSelection: () {
+                    viewModel.navigateToNextPage();
+                  },
+                  repository: HotspotProvisioningRepository(
+                    viam: widget.viam,
+                    pluginWifiConnectService: _pluginWifiConnectService,
+                    permissionService: _permissionService,
+                  ),
                 ),
               ),
-            ),
-            NetworkSelectionScreen(
-              onBack: () async {
-                if (viewModel.connectHotspotPrefixViewModel?.connectedToHotspot == true) {
-                  await viewModel.resetConnectionState();
-                }
-                _goToPreviousPage();
-              },
-              viewModel: viewModel.networkSelectionViewModel,
-              onSelectPrivateNetwork: (network) {
-                viewModel.onNetworkSelected(network);
-              },
-              onSelectPublicNetwork: (network) async {
-                await viewModel.onPublicNetworkSelected(network);
-              },
-              onManualEntry: () {
-                viewModel.onNetworkSelected(null);
-              },
-            ),
-            PasswordInputScreen(viewModel: viewModel.passwordInputViewModel, onBack: _goToPreviousPage),
-            ConfirmationScreen(viewModel: viewModel.confirmationViewModel, onStatusDetermined: _onConfirmationStatusDetermined),
-          ],
-        );
-      }),
+              NetworkSelectionScreen(
+                onBack: () async {
+                  if (viewModel.connectHotspotPrefixViewModel?.connectedToHotspot == true) {
+                    await viewModel.resetConnectionState();
+                  }
+                  _goToPreviousPage();
+                },
+                viewModel: viewModel.networkSelectionViewModel,
+                onSelectPrivateNetwork: (network) {
+                  viewModel.onNetworkSelected(network);
+                },
+                onSelectPublicNetwork: (network) async {
+                  await viewModel.onPublicNetworkSelected(network);
+                },
+                onManualEntry: () {
+                  viewModel.onNetworkSelected(null);
+                },
+              ),
+              PasswordInputScreen(viewModel: viewModel.passwordInputViewModel, onBack: _goToPreviousPage),
+              ConfirmationScreen(viewModel: viewModel.confirmationViewModel, onStatusDetermined: _onConfirmationStatusDetermined),
+            ],
+          );
+        },
+      ),
     );
   }
 }

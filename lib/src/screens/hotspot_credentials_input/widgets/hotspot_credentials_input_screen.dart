@@ -4,11 +4,7 @@ class HotspotCredentialsInputScreen extends StatefulWidget {
   final HotspotCredentialsInputViewModel viewModel;
   final VoidCallback onBack;
 
-  const HotspotCredentialsInputScreen({
-    super.key,
-    required this.viewModel,
-    required this.onBack,
-  });
+  const HotspotCredentialsInputScreen({super.key, required this.viewModel, required this.onBack});
 
   @override
   State<HotspotCredentialsInputScreen> createState() => _HotspotCredentialsInputScreenState();
@@ -29,10 +25,7 @@ class _HotspotCredentialsInputScreenState extends State<HotspotCredentialsInputS
   void _submitCredentials() {
     if (_formKey.currentState!.validate()) {
       FocusScope.of(context).unfocus();
-      widget.viewModel.submitCredentials(
-        _prefixController.text.trim(),
-        _passwordController.text.trim(),
-      );
+      widget.viewModel.submitCredentials(_prefixController.text.trim(), _passwordController.text.trim());
     }
   }
 
@@ -41,8 +34,10 @@ class _HotspotCredentialsInputScreenState extends State<HotspotCredentialsInputS
     return Scaffold(
       backgroundColor: Theme.of(context).colorScheme.surface,
       appBar: AppBar(
-        title: Text("Enter Hotspot Credentials",
-            style: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 18.0, fontWeight: FontWeight.w500)),
+        title: Text(
+          "Enter Hotspot Credentials",
+          style: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 18.0, fontWeight: FontWeight.w500),
+        ),
         backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
         leading: IconButton(
@@ -91,10 +86,7 @@ class _HotspotCredentialsInputScreenState extends State<HotspotCredentialsInputS
                   onFieldSubmitted: (_) => _submitCredentials(),
                 ),
                 const SizedBox(height: 32),
-                CredentialsSubmitButton(
-                  viewModel: widget.viewModel,
-                  onPressed: _submitCredentials,
-                ),
+                CredentialsSubmitButton(viewModel: widget.viewModel, onPressed: _submitCredentials),
                 const Spacer(),
               ],
             ),

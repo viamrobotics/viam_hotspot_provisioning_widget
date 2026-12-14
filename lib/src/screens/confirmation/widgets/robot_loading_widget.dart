@@ -3,10 +3,7 @@ part of '../../../../viam_flutter_hotspot_provisioning_widget.dart';
 class RobotLoadingWidget extends StatelessWidget {
   final int secondsLoading;
 
-  const RobotLoadingWidget({
-    super.key,
-    required this.secondsLoading,
-  });
+  const RobotLoadingWidget({super.key, required this.secondsLoading});
 
   static const int provisioningStillWaitingSeconds = 45;
 

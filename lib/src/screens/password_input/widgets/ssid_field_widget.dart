@@ -4,11 +4,7 @@ class SSIDFieldWidget extends StatelessWidget {
   final PasswordInputViewModel viewModel;
   final NetworkInfo? network;
 
-  const SSIDFieldWidget({
-    super.key,
-    required this.viewModel,
-    this.network,
-  });
+  const SSIDFieldWidget({super.key, required this.viewModel, this.network});
 
   @override
   Widget build(BuildContext context) {
@@ -19,20 +15,10 @@ class SSIDFieldWidget extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16.0, 18.0, 0.0, 8.0),
         child: Row(
           children: [
-            Text(
-              "Wi-Fi network: ",
-              style: TextStyle(
-                fontSize: 14.0,
-                color: Theme.of(context).colorScheme.onSurface,
-              ),
-            ),
+            Text("Wi-Fi network: ", style: TextStyle(fontSize: 14.0, color: Theme.of(context).colorScheme.onSurface)),
             Text(
               network!.ssid,
-              style: TextStyle(
-                fontSize: 15.0,
-                fontWeight: FontWeight.bold,
-                color: Theme.of(context).colorScheme.onSurface,
-              ),
+              style: TextStyle(fontSize: 15.0, fontWeight: FontWeight.bold, color: Theme.of(context).colorScheme.onSurface),
             ),
           ],
         ),
@@ -47,11 +33,7 @@ class SSIDFieldWidget extends StatelessWidget {
           padding: EdgeInsets.fromLTRB(16.0, 16.0, 0.0, 12.0),
           child: Text(
             "Wi-Fi network name",
-            style: TextStyle(
-              fontWeight: FontWeight.bold,
-              fontSize: 16.0,
-              color: Theme.of(context).colorScheme.onSurface,
-            ),
+            style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16.0, color: Theme.of(context).colorScheme.onSurface),
           ),
         ),
         Padding(

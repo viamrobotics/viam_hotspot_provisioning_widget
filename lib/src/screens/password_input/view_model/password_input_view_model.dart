@@ -13,14 +13,11 @@ class PasswordInputViewModel extends ChangeNotifier {
   String? _fragmentIdToWrite;
 
   PasswordInputViewModel({
-    required HotspotProvisioningRepository repository,
-    required RobotPart mainPart,
-    required String? fragmentId,
-    required Function(String? fragmentId) onPasswordSubmitted,
-  })  : _repository = repository,
-        _mainPart = mainPart,
-        _fragmentId = fragmentId,
-        _onPasswordSubmitted = onPasswordSubmitted {
+    required this._repository,
+    required this._mainPart,
+    required this._fragmentId,
+    required this._onPasswordSubmitted,
+  }) {
     // Set up text field listeners
     _passwordController.addListener(notifyListeners);
     _ssidController.addListener(notifyListeners);
@@ -89,10 +86,7 @@ class PasswordInputViewModel extends ChangeNotifier {
       // This is why we are NOT sending them at the same time.
       final response = await repository.getSmartMachineStatus();
       if (!response.hasSmartMachineCredentials) {
-        await repository.setSmartMachineCredentials(
-          id: _mainPart.id,
-          secret: _mainPart.secret,
-        );
+        await repository.setSmartMachineCredentials(id: _mainPart.id, secret: _mainPart.secret);
       }
       // For public networks, submit empty string as password
       final String password = _network != null && isPublicNetwork(_network!) ? '' : _passwordController.text.trim();

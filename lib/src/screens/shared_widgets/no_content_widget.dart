@@ -7,14 +7,7 @@ class NoContentWidget extends StatelessWidget {
   final List<Widget>? buttons;
   final PillButton? button;
 
-  const NoContentWidget({
-    super.key,
-    this.icon,
-    required this.titleString,
-    this.bodyString,
-    this.button,
-    this.buttons,
-  });
+  const NoContentWidget({super.key, this.icon, required this.titleString, this.bodyString, this.button, this.buttons});
 
   @override
   Widget build(BuildContext context) {
@@ -28,11 +21,7 @@ class NoContentWidget extends StatelessWidget {
           ),
           Text(
             titleString,
-            style: TextStyle(
-              fontSize: 16.0,
-              color: Theme.of(context).colorScheme.onSurface,
-              fontWeight: FontWeight.bold,
-            ),
+            style: TextStyle(fontSize: 16.0, color: Theme.of(context).colorScheme.onSurface, fontWeight: FontWeight.bold),
           ),
           if (bodyString != null)
             Padding(
@@ -40,30 +29,18 @@ class NoContentWidget extends StatelessWidget {
               child: Text(
                 bodyString!,
                 textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: 14.0,
-                  color: Theme.of(context).colorScheme.onSurface,
-                  fontWeight: FontWeight.w400,
-                ),
+                style: TextStyle(fontSize: 14.0, color: Theme.of(context).colorScheme.onSurface, fontWeight: FontWeight.w400),
               ),
             ),
           if (buttons != null)
             Padding(
               padding: const EdgeInsets.only(top: 24.0),
               child: Column(
-                children: buttons!
-                    .map((button) => Padding(
-                          padding: const EdgeInsets.only(bottom: 8.0),
-                          child: button,
-                        ))
-                    .toList(),
+                children: buttons!.map((button) => Padding(padding: const EdgeInsets.only(bottom: 8.0), child: button)).toList(),
               ),
             )
           else if (button != null)
-            Padding(
-              padding: const EdgeInsets.only(top: 24.0),
-              child: button!,
-            )
+            Padding(padding: const EdgeInsets.only(top: 24.0), child: button!),
         ],
       ),
     );

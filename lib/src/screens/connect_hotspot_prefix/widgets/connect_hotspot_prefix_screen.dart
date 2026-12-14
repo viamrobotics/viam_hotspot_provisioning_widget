@@ -4,21 +4,14 @@ class ConnectHotspotPrefixScreen extends StatefulWidget {
   final ConnectHotspotPrefixViewModel viewModel;
   final VoidCallback onBack;
 
-  const ConnectHotspotPrefixScreen({
-    super.key,
-    required this.viewModel,
-    required this.onBack,
-  });
+  const ConnectHotspotPrefixScreen({super.key, required this.viewModel, required this.onBack});
 
   @override
   State<ConnectHotspotPrefixScreen> createState() => _ConnectHotspotPrefixScreenState();
 }
 
 class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen> {
-  TextStyle get listStyle => TextStyle(
-        color: Theme.of(context).colorScheme.onSurface,
-        fontSize: 16.0,
-      );
+  TextStyle get listStyle => TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 16.0);
 
   @override
   void initState() {
@@ -45,12 +38,7 @@ class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen>
           content: const Text(
             'Please enable precise location permissions in your device settings to continue.\n\nWi-Fi information is considered location information on Android.',
           ),
-          actions: <Widget>[
-            OutlinedButton(
-              child: const Text('Continue'),
-              onPressed: () => Navigator.of(context).pop(),
-            ),
-          ],
+          actions: <Widget>[OutlinedButton(child: const Text('Continue'), onPressed: () => Navigator.of(context).pop())],
         );
       },
     );
@@ -65,12 +53,7 @@ class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen>
           'Hotspot credentials are required but were not provided. '
           'Please ensure hotspotPrefix and hotspotPassword are set when calling this flow with promptForCredentials set to false.',
         ),
-        actions: [
-          PlatformDialogAction(
-            onPressed: Navigator.of(context).pop,
-            child: const Text('OK'),
-          )
-        ],
+        actions: [PlatformDialogAction(onPressed: Navigator.of(context).pop, child: const Text('OK'))],
       ),
     );
   }
@@ -81,12 +64,7 @@ class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen>
       builder: (context) => AlertDialog.adaptive(
         title: const Text('Connection Failed'),
         content: const Text('Failed to connect to the device hotspot. Please try again.'),
-        actions: [
-          PlatformDialogAction(
-            onPressed: Navigator.of(context).pop,
-            child: const Text('OK'),
-          )
-        ],
+        actions: [PlatformDialogAction(onPressed: Navigator.of(context).pop, child: const Text('OK'))],
       ),
     );
   }
@@ -96,8 +74,10 @@ class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen>
     return Scaffold(
       backgroundColor: Theme.of(context).colorScheme.surface,
       appBar: AppBar(
-        title: Text("Connect to Device Hotspot",
-            style: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 18.0, fontWeight: FontWeight.w500)),
+        title: Text(
+          "Connect to Device Hotspot",
+          style: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 18.0, fontWeight: FontWeight.w500),
+        ),
         backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
         leading: IconButton(
@@ -133,10 +113,7 @@ class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen>
                           padding: const EdgeInsets.symmetric(horizontal: 14.0, vertical: 24.0),
                           child: Text(
                             "Steps to connect to your device:",
-                            style: TextStyle(
-                              fontSize: 20.0,
-                              color: Theme.of(context).colorScheme.onSurface,
-                            ),
+                            style: TextStyle(fontSize: 20.0, color: Theme.of(context).colorScheme.onSurface),
                           ),
                         ),
                         Padding(
@@ -160,12 +137,7 @@ class _ConnectHotspotPrefixScreenState extends State<ConnectHotspotPrefixScreen>
                                   children: [
                                     Icon(Icons.check_circle, color: Colors.green),
                                     const SizedBox(width: 8.0),
-                                    Expanded(
-                                      child: Text(
-                                        "You are connected to the device's hotspot.",
-                                        style: listStyle,
-                                      ),
-                                    ),
+                                    Expanded(child: Text("You are connected to the device's hotspot.", style: listStyle)),
                                   ],
                                 ),
                               ],

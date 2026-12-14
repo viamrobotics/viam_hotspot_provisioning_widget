@@ -4,11 +4,7 @@ class CredentialsWarningBanner extends StatelessWidget {
   final bool prefixConfigured;
   final bool passwordConfigured;
 
-  const CredentialsWarningBanner({
-    super.key,
-    required this.prefixConfigured,
-    required this.passwordConfigured,
-  });
+  const CredentialsWarningBanner({super.key, required this.prefixConfigured, required this.passwordConfigured});
 
   String get _warningMessage {
     if (prefixConfigured && passwordConfigured) {
@@ -37,13 +33,7 @@ class CredentialsWarningBanner extends StatelessWidget {
           Icon(Icons.warning_amber_rounded, color: Theme.of(context).colorScheme.onSecondaryContainer),
           const SizedBox(width: 12),
           Expanded(
-            child: Text(
-              _warningMessage,
-              style: TextStyle(
-                color: Theme.of(context).colorScheme.onSecondaryContainer,
-                fontSize: 14,
-              ),
-            ),
+            child: Text(_warningMessage, style: TextStyle(color: Theme.of(context).colorScheme.onSecondaryContainer, fontSize: 14)),
           ),
         ],
       ),

@@ -5,49 +5,23 @@ class HotspotProvisioningRepository {
   final PluginWifiConnectService pluginWifiConnectService;
   final PermissionService permissionService;
 
-  HotspotProvisioningRepository({
-    required this.viam,
-    required this.pluginWifiConnectService,
-    required this.permissionService,
-  });
+  HotspotProvisioningRepository({required this.viam, required this.pluginWifiConnectService, required this.permissionService});
 
   Future<GetSmartMachineStatusResponse> getSmartMachineStatus() async {
     return await viam.provisioningClient.getSmartMachineStatus();
   }
 
-  Future<void> setSmartMachineCredentials({
-    required String id,
-    required String secret,
-  }) async {
-    await viam.provisioningClient.setSmartMachineCredentials(
-      id: id,
-      secret: secret,
-    );
+  Future<void> setSmartMachineCredentials({required String id, required String secret}) async {
+    await viam.provisioningClient.setSmartMachineCredentials(id: id, secret: secret);
   }
 
   // For versions of viam-agent less than 0.20.0
-  Future<void> setNetworkCredentialsOnOldAgent({
-    required NetworkType type,
-    required String ssid,
-    required String psk,
-  }) {
-    return viam.provisioningClient.setNetworkCredentials(
-      type: type,
-      ssid: ssid,
-      psk: psk,
-    );
+  Future<void> setNetworkCredentialsOnOldAgent({required NetworkType type, required String ssid, required String psk}) {
+    return viam.provisioningClient.setNetworkCredentials(type: type, ssid: ssid, psk: psk);
   }
 
-  Future<void> setNetworkCredentials({
-    required NetworkType type,
-    required String ssid,
-    required String psk,
-  }) async {
-    await viam.provisioningClient.setNetworkCredentials(
-      type: type,
-      ssid: ssid,
-      psk: psk,
-    );
+  Future<void> setNetworkCredentials({required NetworkType type, required String ssid, required String psk}) async {
+    await viam.provisioningClient.setNetworkCredentials(type: type, ssid: ssid, psk: psk);
   }
 
   Future<void> exitProvisioning() async {
@@ -93,11 +67,7 @@ class HotspotProvisioningRepository {
     return await permissionService.getLocationPermission();
   }
 
-  Future<void> updateRobotPart({
-    required String partId,
-    required String robotName,
-    required Map<String, dynamic> config,
-  }) async {
+  Future<void> updateRobotPart({required String partId, required String robotName, required Map<String, dynamic> config}) async {
     await viam.appClient.updateRobotPart(partId, robotName, config);
   }
 
