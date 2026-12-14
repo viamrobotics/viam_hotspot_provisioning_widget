@@ -4,11 +4,7 @@ class CredentialsSubmitButton extends StatelessWidget {
   final HotspotCredentialsInputViewModel viewModel;
   final VoidCallback onPressed;
 
-  const CredentialsSubmitButton({
-    super.key,
-    required this.viewModel,
-    required this.onPressed,
-  });
+  const CredentialsSubmitButton({super.key, required this.viewModel, required this.onPressed});
 
   @override
   Widget build(BuildContext context) {

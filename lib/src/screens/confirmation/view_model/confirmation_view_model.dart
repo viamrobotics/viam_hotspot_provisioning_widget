@@ -67,28 +67,20 @@ class ConfirmationViewModel {
     return await _repository.disconnect();
   }
 
-// Override the currentfragment on the robot with the new fragment
+  // Override the currentfragment on the robot with the new fragment
   Future<void> performFragmentOverride() async {
     if (_fragmentId == null || _fragmentId!.isEmpty) return;
     Map<String, dynamic> config = {
-      "fragments": [_fragmentId]
+      "fragments": [_fragmentId],
     };
-    await _repository.updateRobotPart(
-      partId: _mainPart.id,
-      robotName: _robot.name,
-      config: config,
-    );
+    await _repository.updateRobotPart(partId: _mainPart.id, robotName: _robot.name, config: config);
   }
 
   // Update the new robot's config with the saved config from the old robot
   Future<void> applyRobotConfig() async {
     if (_robotConfig == null) return;
     try {
-      await _repository.updateRobotPart(
-        partId: _mainPart.id,
-        robotName: _mainPart.name,
-        config: _robotConfig,
-      );
+      await _repository.updateRobotPart(partId: _mainPart.id, robotName: _mainPart.name, config: _robotConfig);
     } catch (e) {
       debugPrint('Error applying robotConfig: ${e.toString()}');
     }

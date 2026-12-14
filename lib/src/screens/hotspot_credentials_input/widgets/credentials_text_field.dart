@@ -21,10 +21,7 @@ class CredentialsTextField extends StatelessWidget {
     return TextFormField(
       controller: controller,
       autocorrect: false,
-      decoration: InputDecoration(
-        labelText: label,
-        border: const OutlineInputBorder(),
-      ),
+      decoration: InputDecoration(labelText: label, border: const OutlineInputBorder()),
       validator: validator,
       textInputAction: textInputAction,
       onFieldSubmitted: onFieldSubmitted,

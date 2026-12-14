@@ -86,10 +86,7 @@ class PasswordInputViewModel extends ChangeNotifier {
       // This is why we are NOT sending them at the same time.
       final response = await repository.getSmartMachineStatus();
       if (!response.hasSmartMachineCredentials) {
-        await repository.setSmartMachineCredentials(
-          id: _mainPart.id,
-          secret: _mainPart.secret,
-        );
+        await repository.setSmartMachineCredentials(id: _mainPart.id, secret: _mainPart.secret);
       }
       // For public networks, submit empty string as password
       final String password = _network != null && isPublicNetwork(_network!) ? '' : _passwordController.text.trim();

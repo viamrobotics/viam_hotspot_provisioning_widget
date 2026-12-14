@@ -5,11 +5,7 @@ class HotspotCredentialsInputViewModel extends ChangeNotifier {
   final String? configuredHotspotPassword;
   final Function(String prefix, String password) onCredentialsSubmitted;
 
-  HotspotCredentialsInputViewModel({
-    this.configuredHotspotPrefix,
-    this.configuredHotspotPassword,
-    required this.onCredentialsSubmitted,
-  });
+  HotspotCredentialsInputViewModel({this.configuredHotspotPrefix, this.configuredHotspotPassword, required this.onCredentialsSubmitted});
 
   bool _isSubmitting = false;
   bool get isSubmitting => _isSubmitting;

@@ -1,9 +1,7 @@
 part of '../../../../../viam_flutter_hotspot_provisioning_widget.dart';
 
 class NetworkSelectionViewModel extends ChangeNotifier {
-  NetworkSelectionViewModel({
-    required this.repository,
-  });
+  NetworkSelectionViewModel({required this.repository});
 
   final HotspotProvisioningRepository repository;
 

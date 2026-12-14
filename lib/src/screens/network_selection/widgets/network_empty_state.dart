@@ -1,12 +1,7 @@
 part of '../../../../../viam_flutter_hotspot_provisioning_widget.dart';
 
 class NetworkEmptyState extends StatelessWidget {
-  const NetworkEmptyState({
-    super.key,
-    required this.onManualEntry,
-    required this.onRefresh,
-    required this.isLoading,
-  });
+  const NetworkEmptyState({super.key, required this.onManualEntry, required this.onRefresh, required this.isLoading});
 
   final VoidCallback onManualEntry;
   final VoidCallback onRefresh;
@@ -36,7 +31,10 @@ class NetworkEmptyState extends StatelessWidget {
             children: [
               Icon(Icons.refresh, color: Theme.of(context).colorScheme.onPrimary),
               SizedBox(width: 8),
-              Text("Try again", style: TextStyle(color: Theme.of(context).colorScheme.onPrimary, fontWeight: FontWeight.w500)),
+              Text(
+                "Try again",
+                style: TextStyle(color: Theme.of(context).colorScheme.onPrimary, fontWeight: FontWeight.w500),
+              ),
             ],
           ),
         ),

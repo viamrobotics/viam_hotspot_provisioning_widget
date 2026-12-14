@@ -37,8 +37,10 @@ class _NetworkSelectionScreenState extends State<NetworkSelectionScreen> {
     return Scaffold(
       backgroundColor: Theme.of(context).colorScheme.surface,
       appBar: AppBar(
-        title: Text("Connect to your machine's Wi-Fi",
-            style: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 18.0, fontWeight: FontWeight.w500)),
+        title: Text(
+          "Connect to your machine's Wi-Fi",
+          style: TextStyle(color: Theme.of(context).colorScheme.onSurface, fontSize: 18.0, fontWeight: FontWeight.w500),
+        ),
         backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
         leading: IconButton(
@@ -51,10 +53,7 @@ class _NetworkSelectionScreenState extends State<NetworkSelectionScreen> {
           listenable: widget.viewModel,
           builder: (context, child) {
             if (widget.viewModel.loadingNetworks) {
-              return const NoContentWidget(
-                titleString: "Scanning...",
-                bodyString: "Looking for visible networks...",
-              );
+              return const NoContentWidget(titleString: "Scanning...", bodyString: "Looking for visible networks...");
             }
             if (widget.viewModel.machineVisibleNetworks.isEmpty) {
               return NetworkEmptyState(
@@ -72,10 +71,7 @@ class _NetworkSelectionScreenState extends State<NetworkSelectionScreen> {
                     padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 24.0),
                     child: Text(
                       "Connect to your machine's Wi-Fi",
-                      style: TextStyle(
-                        fontSize: 14.0,
-                        color: Theme.of(context).colorScheme.onSurface,
-                      ),
+                      style: TextStyle(fontSize: 14.0, color: Theme.of(context).colorScheme.onSurface),
                     ),
                   ),
                   Expanded(
@@ -87,9 +83,7 @@ class _NetworkSelectionScreenState extends State<NetworkSelectionScreen> {
                       securityToIcon: widget.viewModel.securityToIcon,
                     ),
                   ),
-                  ManualEntryButton(
-                    onManualEntry: widget.onManualEntry,
-                  ),
+                  ManualEntryButton(onManualEntry: widget.onManualEntry),
                 ],
               ),
             );

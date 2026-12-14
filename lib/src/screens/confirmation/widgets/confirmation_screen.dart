@@ -3,11 +3,7 @@ part of '../../../../../viam_flutter_hotspot_provisioning_widget.dart';
 enum MachineStatus { online, offline, loading }
 
 class ConfirmationScreen extends StatefulWidget {
-  const ConfirmationScreen({
-    super.key,
-    required this.viewModel,
-    required this.onStatusDetermined,
-  });
+  const ConfirmationScreen({super.key, required this.viewModel, required this.onStatusDetermined});
 
   final ConfirmationViewModel viewModel;
   final void Function(Robot robot, MachineStatus status) onStatusDetermined;
@@ -36,11 +32,7 @@ class _ConfirmationScreenState extends State<ConfirmationScreen> {
       canPop: false,
       child: Scaffold(
         backgroundColor: Theme.of(context).colorScheme.surface,
-        appBar: AppBar(
-          backgroundColor: Theme.of(context).colorScheme.surface,
-          elevation: 0,
-          automaticallyImplyLeading: false,
-        ),
+        appBar: AppBar(backgroundColor: Theme.of(context).colorScheme.surface, elevation: 0, automaticallyImplyLeading: false),
         body: SafeArea(
           child: StreamBuilder<MachineStatus>(
             stream: widget.viewModel.machineStatusStream,

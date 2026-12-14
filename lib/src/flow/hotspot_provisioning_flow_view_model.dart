@@ -50,21 +50,24 @@ class HotspotProvisioningFlowViewModel extends ChangeNotifier {
       pluginWifiConnectService: pluginWifiConnectService,
       permissionService: permissionService,
     );
-    this.hotspotCredentialsInputViewModel = hotspotCredentialsInputViewModel ??
+    this.hotspotCredentialsInputViewModel =
+        hotspotCredentialsInputViewModel ??
         HotspotCredentialsInputViewModel(
           configuredHotspotPrefix: configuredHotspotPrefix,
           configuredHotspotPassword: configuredHotspotPassword,
           onCredentialsSubmitted: onCredentialsSubmitted,
         );
     this.networkSelectionViewModel = networkSelectionViewModel ?? NetworkSelectionViewModel(repository: _repository);
-    this.passwordInputViewModel = passwordInputViewModel ??
+    this.passwordInputViewModel =
+        passwordInputViewModel ??
         PasswordInputViewModel(
           repository: _repository,
           mainPart: mainPart,
           fragmentId: fragmentId,
           onPasswordSubmitted: onPasswordSubmitted,
         );
-    this.confirmationViewModel = confirmationViewModel ??
+    this.confirmationViewModel =
+        confirmationViewModel ??
         ConfirmationViewModel(
           repository: _repository,
           robot: robot,
@@ -89,10 +92,7 @@ class HotspotProvisioningFlowViewModel extends ChangeNotifier {
   void onCredentialsSubmitted(String prefix, String password) {
     _userHotspotPrefix = prefix;
     _userHotspotPassword = password;
-    connectHotspotPrefixViewModel?.updateCredentials(
-      hotspotPrefix: prefix,
-      hotspotPassword: password,
-    );
+    connectHotspotPrefixViewModel?.updateCredentials(hotspotPrefix: prefix, hotspotPassword: password);
     notifyListeners();
     pageController.nextPage(duration: const Duration(milliseconds: 300), curve: Curves.easeInOut);
     hotspotCredentialsInputViewModel.resetSubmitting();

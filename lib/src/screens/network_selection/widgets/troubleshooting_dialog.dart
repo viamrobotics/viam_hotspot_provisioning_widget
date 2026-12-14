@@ -3,18 +3,13 @@ part of '../../../../viam_flutter_hotspot_provisioning_widget.dart';
 class TroubleshootingDialog extends StatelessWidget {
   final VoidCallback onManualEntry;
 
-  const TroubleshootingDialog({
-    super.key,
-    required this.onManualEntry,
-  });
+  const TroubleshootingDialog({super.key, required this.onManualEntry});
 
   @override
   Widget build(BuildContext context) {
     return Dialog(
       backgroundColor: Theme.of(context).colorScheme.surface,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(24.0),
-      ),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24.0)),
       child: Padding(
         padding: const EdgeInsets.all(24.0),
         child: Column(
@@ -23,20 +18,13 @@ class TroubleshootingDialog extends StatelessWidget {
           children: [
             Text(
               "Troubleshooting",
-              style: TextStyle(
-                fontSize: 22,
-                fontWeight: FontWeight.w400,
-                color: Theme.of(context).colorScheme.onSurface,
-              ),
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.w400, color: Theme.of(context).colorScheme.onSurface),
             ),
             const SizedBox(height: 16),
             Text(
               "If your devices's Wi-Fi network isn't showing up in this list, turn your device off and back on again.\n\n"
               "If you've tried this and it still isn't appearing, you can connect by manually entering your network info.",
-              style: TextStyle(
-                fontSize: 15,
-                color: Theme.of(context).colorScheme.onSurface,
-              ),
+              style: TextStyle(fontSize: 15, color: Theme.of(context).colorScheme.onSurface),
             ),
             const SizedBox(height: 24),
             SizedBox(

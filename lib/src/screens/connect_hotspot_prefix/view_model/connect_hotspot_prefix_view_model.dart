@@ -22,10 +22,7 @@ class ConnectHotspotPrefixViewModel extends ChangeNotifier {
   String get hotspotPrefix => _hotspotPrefix;
   String get hotspotPassword => _hotspotPassword;
 
-  void updateCredentials({
-    required String hotspotPrefix,
-    required String hotspotPassword,
-  }) {
+  void updateCredentials({required String hotspotPrefix, required String hotspotPassword}) {
     _hotspotPrefix = hotspotPrefix;
     _hotspotPassword = hotspotPassword;
     notifyListeners();
@@ -84,7 +81,7 @@ class ConnectHotspotPrefixViewModel extends ChangeNotifier {
     setConnectedToHotspot(false);
   }
 
-// This function should only ever be called after we are connected to the hotspot
+  // This function should only ever be called after we are connected to the hotspot
   void findProvisionedMachine() {
     if (_pollingForMachine || _foundValidSmartMachineStatus) return;
 
