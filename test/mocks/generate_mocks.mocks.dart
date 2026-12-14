@@ -4,20 +4,22 @@
 // Do not manually edit this file.
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'dart:async' as _i8;
 
-import 'package:cupertino_ui/cupertino_ui.dart' as _i7;
-import 'package:listen/src/listen.dart' as _i13;
+import 'dart:async' as _i9;
+
+import 'package:cupertino_ui/cupertino_ui.dart' as _i8;
+import 'package:listen/src/listen.dart' as _i14;
 import 'package:mockito/mockito.dart' as _i1;
-import 'package:mockito/src/dummies.dart' as _i10;
-import 'package:permission_handler/permission_handler.dart' as _i9;
+import 'package:mockito/src/dummies.dart' as _i11;
+import 'package:permission_handler/permission_handler.dart' as _i10;
 import 'package:viam_flutter_hotspot_provisioning_widget/viam_flutter_hotspot_provisioning_widget.dart'
     as _i3;
 import 'package:viam_sdk/protos/app/app.dart' as _i4;
-import 'package:viam_sdk/protos/app/packages.dart' as _i12;
+import 'package:viam_sdk/protos/app/packages.dart' as _i13;
 import 'package:viam_sdk/src/app/app.dart' as _i5;
 import 'package:viam_sdk/src/app/billing.dart' as _i6;
-import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' as _i11;
+import 'package:viam_sdk/src/gen/app/v1/assistant.pb.dart' as _i7;
+import 'package:viam_sdk/src/gen/common/v1/common.pb.dart' as _i12;
 import 'package:viam_sdk/viam_sdk.dart' as _i2;
 
 // ignore_for_file: type=lint
@@ -180,85 +182,115 @@ class _FakeCreateKeyFromExistingKeyAuthorizationsResponse_24
   ) : super(parent, parentInvocation);
 }
 
-class _FakeGetOrganizationMetadataResponse_25 extends _i1.SmartFake
+class _FakeCreateOAuthAppUserResponse_25 extends _i1.SmartFake
+    implements _i4.CreateOAuthAppUserResponse {
+  _FakeCreateOAuthAppUserResponse_25(Object parent, Invocation parentInvocation)
+    : super(parent, parentInvocation);
+}
+
+class _FakeGetOrganizationMetadataResponse_26 extends _i1.SmartFake
     implements _i4.GetOrganizationMetadataResponse {
-  _FakeGetOrganizationMetadataResponse_25(
+  _FakeGetOrganizationMetadataResponse_26(
     Object parent,
     Invocation parentInvocation,
   ) : super(parent, parentInvocation);
 }
 
-class _FakeGetLocationMetadataResponse_26 extends _i1.SmartFake
+class _FakeGetLocationMetadataResponse_27 extends _i1.SmartFake
     implements _i4.GetLocationMetadataResponse {
-  _FakeGetLocationMetadataResponse_26(
+  _FakeGetLocationMetadataResponse_27(
     Object parent,
     Invocation parentInvocation,
   ) : super(parent, parentInvocation);
 }
 
-class _FakeGetRobotMetadataResponse_27 extends _i1.SmartFake
+class _FakeGetRobotMetadataResponse_28 extends _i1.SmartFake
     implements _i4.GetRobotMetadataResponse {
-  _FakeGetRobotMetadataResponse_27(Object parent, Invocation parentInvocation)
+  _FakeGetRobotMetadataResponse_28(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
-class _FakeGetRobotPartMetadataResponse_28 extends _i1.SmartFake
+class _FakeGetRobotPartMetadataResponse_29 extends _i1.SmartFake
     implements _i4.GetRobotPartMetadataResponse {
-  _FakeGetRobotPartMetadataResponse_28(
+  _FakeGetRobotPartMetadataResponse_29(
     Object parent,
     Invocation parentInvocation,
   ) : super(parent, parentInvocation);
 }
 
-class _FakePageController_29 extends _i1.SmartFake
-    implements _i7.PageController {
-  _FakePageController_29(Object parent, Invocation parentInvocation)
+class _FakeListAssistantConversationsResponse_30 extends _i1.SmartFake
+    implements _i7.ListAssistantConversationsResponse {
+  _FakeListAssistantConversationsResponse_30(
+    Object parent,
+    Invocation parentInvocation,
+  ) : super(parent, parentInvocation);
+}
+
+class _FakeGetAssistantConversationResponse_31 extends _i1.SmartFake
+    implements _i7.GetAssistantConversationResponse {
+  _FakeGetAssistantConversationResponse_31(
+    Object parent,
+    Invocation parentInvocation,
+  ) : super(parent, parentInvocation);
+}
+
+class _FakeListAssistantModelsResponse_32 extends _i1.SmartFake
+    implements _i7.ListAssistantModelsResponse {
+  _FakeListAssistantModelsResponse_32(
+    Object parent,
+    Invocation parentInvocation,
+  ) : super(parent, parentInvocation);
+}
+
+class _FakePageController_33 extends _i1.SmartFake
+    implements _i8.PageController {
+  _FakePageController_33(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
-class _FakeHotspotCredentialsInputViewModel_30 extends _i1.SmartFake
+class _FakeHotspotCredentialsInputViewModel_34 extends _i1.SmartFake
     implements _i3.HotspotCredentialsInputViewModel {
-  _FakeHotspotCredentialsInputViewModel_30(
+  _FakeHotspotCredentialsInputViewModel_34(
     Object parent,
     Invocation parentInvocation,
   ) : super(parent, parentInvocation);
 }
 
-class _FakeNetworkSelectionViewModel_31 extends _i1.SmartFake
+class _FakeNetworkSelectionViewModel_35 extends _i1.SmartFake
     implements _i3.NetworkSelectionViewModel {
-  _FakeNetworkSelectionViewModel_31(Object parent, Invocation parentInvocation)
+  _FakeNetworkSelectionViewModel_35(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
-class _FakePasswordInputViewModel_32 extends _i1.SmartFake
+class _FakePasswordInputViewModel_36 extends _i1.SmartFake
     implements _i3.PasswordInputViewModel {
-  _FakePasswordInputViewModel_32(Object parent, Invocation parentInvocation)
+  _FakePasswordInputViewModel_36(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
-class _FakeConfirmationViewModel_33 extends _i1.SmartFake
+class _FakeConfirmationViewModel_37 extends _i1.SmartFake
     implements _i3.ConfirmationViewModel {
-  _FakeConfirmationViewModel_33(Object parent, Invocation parentInvocation)
+  _FakeConfirmationViewModel_37(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
-class _FakeScrollPosition_34 extends _i1.SmartFake
-    implements _i7.ScrollPosition {
-  _FakeScrollPosition_34(Object parent, Invocation parentInvocation)
+class _FakeScrollPosition_38 extends _i1.SmartFake
+    implements _i8.ScrollPosition {
+  _FakeScrollPosition_38(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
-class _FakeHotspotProvisioningRepository_35 extends _i1.SmartFake
+class _FakeHotspotProvisioningRepository_39 extends _i1.SmartFake
     implements _i3.HotspotProvisioningRepository {
-  _FakeHotspotProvisioningRepository_35(
+  _FakeHotspotProvisioningRepository_39(
     Object parent,
     Invocation parentInvocation,
   ) : super(parent, parentInvocation);
 }
 
-class _FakeTextEditingController_36 extends _i1.SmartFake
-    implements _i7.TextEditingController {
-  _FakeTextEditingController_36(Object parent, Invocation parentInvocation)
+class _FakeTextEditingController_40 extends _i1.SmartFake
+    implements _i8.TextEditingController {
+  _FakeTextEditingController_40(Object parent, Invocation parentInvocation)
     : super(parent, parentInvocation);
 }
 
@@ -297,19 +329,19 @@ class MockHotspotProvisioningRepository extends _i1.Mock
   ) as _i3.PermissionService);
 
   @override
-  _i8.Future<_i2.GetSmartMachineStatusResponse> getSmartMachineStatus() =>
+  _i9.Future<_i2.GetSmartMachineStatusResponse> getSmartMachineStatus() =>
       (super.noSuchMethod(
         Invocation.method(#getSmartMachineStatus, []),
-        returnValue: _i8.Future<_i2.GetSmartMachineStatusResponse>.value(
+        returnValue: _i9.Future<_i2.GetSmartMachineStatusResponse>.value(
           _FakeGetSmartMachineStatusResponse_3(
             this,
             Invocation.method(#getSmartMachineStatus, []),
           ),
         ),
-      ) as _i8.Future<_i2.GetSmartMachineStatusResponse>);
+      ) as _i9.Future<_i2.GetSmartMachineStatusResponse>);
 
   @override
-  _i8.Future<void> setSmartMachineCredentials({
+  _i9.Future<void> setSmartMachineCredentials({
     required String? id,
     required String? secret,
   }) => (super.noSuchMethod(
@@ -317,12 +349,12 @@ class MockHotspotProvisioningRepository extends _i1.Mock
       #id: id,
       #secret: secret,
     }),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> setNetworkCredentialsOnOldAgent({
+  _i9.Future<void> setNetworkCredentialsOnOldAgent({
     required _i2.NetworkType? type,
     required String? ssid,
     required String? psk,
@@ -332,12 +364,12 @@ class MockHotspotProvisioningRepository extends _i1.Mock
       #ssid: ssid,
       #psk: psk,
     }),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> setNetworkCredentials({
+  _i9.Future<void> setNetworkCredentials({
     required _i2.NetworkType? type,
     required String? ssid,
     required String? psk,
@@ -347,31 +379,31 @@ class MockHotspotProvisioningRepository extends _i1.Mock
       #ssid: ssid,
       #psk: psk,
     }),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> exitProvisioning() => (super.noSuchMethod(
+  _i9.Future<void> exitProvisioning() => (super.noSuchMethod(
     Invocation.method(#exitProvisioning, []),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i2.NetworkInfo>> getNetworkList() => (super.noSuchMethod(
+  _i9.Future<List<_i2.NetworkInfo>> getNetworkList() => (super.noSuchMethod(
     Invocation.method(#getNetworkList, []),
-    returnValue: _i8.Future<List<_i2.NetworkInfo>>.value(<_i2.NetworkInfo>[]),
-  ) as _i8.Future<List<_i2.NetworkInfo>>);
+    returnValue: _i9.Future<List<_i2.NetworkInfo>>.value(<_i2.NetworkInfo>[]),
+  ) as _i9.Future<List<_i2.NetworkInfo>>);
 
   @override
-  _i8.Future<String?> getCurrentSSID() => (super.noSuchMethod(
+  _i9.Future<String?> getCurrentSSID() => (super.noSuchMethod(
     Invocation.method(#getCurrentSSID, []),
-    returnValue: _i8.Future<String?>.value(),
-  ) as _i8.Future<String?>);
+    returnValue: _i9.Future<String?>.value(),
+  ) as _i9.Future<String?>);
 
   @override
-  _i8.Future<bool> connectToSecureNetworkByPrefix({
+  _i9.Future<bool> connectToSecureNetworkByPrefix({
     required String? prefix,
     required String? password,
     required bool? isWep,
@@ -385,32 +417,32 @@ class MockHotspotProvisioningRepository extends _i1.Mock
       #isWpa3: isWpa3,
       #saveNetwork: saveNetwork,
     }),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  _i8.Future<bool> disconnect() => (super.noSuchMethod(
+  _i9.Future<bool> disconnect() => (super.noSuchMethod(
     Invocation.method(#disconnect, []),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  _i8.Future<_i9.PermissionStatus> requestLocationPermission() =>
+  _i9.Future<_i10.PermissionStatus> requestLocationPermission() =>
       (super.noSuchMethod(
         Invocation.method(#requestLocationPermission, []),
-        returnValue: _i8.Future<_i9.PermissionStatus>.value(
-          _i9.PermissionStatus.denied,
+        returnValue: _i9.Future<_i10.PermissionStatus>.value(
+          _i10.PermissionStatus.denied,
         ),
-      ) as _i8.Future<_i9.PermissionStatus>);
+      ) as _i9.Future<_i10.PermissionStatus>);
 
   @override
-  _i8.Future<bool> getLocationPermission() => (super.noSuchMethod(
+  _i9.Future<bool> getLocationPermission() => (super.noSuchMethod(
     Invocation.method(#getLocationPermission, []),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  _i8.Future<void> updateRobotPart({
+  _i9.Future<void> updateRobotPart({
     required String? partId,
     required String? robotName,
     required Map<String, dynamic>? config,
@@ -420,26 +452,26 @@ class MockHotspotProvisioningRepository extends _i1.Mock
       #robotName: robotName,
       #config: config,
     }),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.Robot> getRobot(String? robotId) => (super.noSuchMethod(
+  _i9.Future<_i4.Robot> getRobot(String? robotId) => (super.noSuchMethod(
     Invocation.method(#getRobot, [robotId]),
-    returnValue: _i8.Future<_i4.Robot>.value(
+    returnValue: _i9.Future<_i4.Robot>.value(
       _FakeRobot_4(this, Invocation.method(#getRobot, [robotId])),
     ),
-  ) as _i8.Future<_i4.Robot>);
+  ) as _i9.Future<_i4.Robot>);
 
   @override
-  _i8.Future<_i3.MachineStatus> calculateMachineStatus(_i4.Robot? robot) =>
+  _i9.Future<_i3.MachineStatus> calculateMachineStatus(_i4.Robot? robot) =>
       (super.noSuchMethod(
         Invocation.method(#calculateMachineStatus, [robot]),
-        returnValue: _i8.Future<_i3.MachineStatus>.value(
+        returnValue: _i9.Future<_i3.MachineStatus>.value(
           _i3.MachineStatus.online,
         ),
-      ) as _i8.Future<_i3.MachineStatus>);
+      ) as _i9.Future<_i3.MachineStatus>);
 }
 
 /// A class which mocks [Viam].
@@ -487,16 +519,16 @@ class MockViam extends _i1.Mock implements _i2.Viam {
   ) as _i2.ProvisioningClient);
 
   @override
-  _i8.Future<_i2.RobotClient> getRobotClient(_i4.Robot? robot) =>
+  _i9.Future<_i2.RobotClient> getRobotClient(_i4.Robot? robot) =>
       (super.noSuchMethod(
         Invocation.method(#getRobotClient, [robot]),
-        returnValue: _i8.Future<_i2.RobotClient>.value(
+        returnValue: _i9.Future<_i2.RobotClient>.value(
           _FakeRobotClient_10(
             this,
             Invocation.method(#getRobotClient, [robot]),
           ),
         ),
-      ) as _i8.Future<_i2.RobotClient>);
+      ) as _i9.Future<_i2.RobotClient>);
 }
 
 /// A class which mocks [ProvisioningClient].
@@ -509,19 +541,19 @@ class MockProvisioningClient extends _i1.Mock
   }
 
   @override
-  _i8.Future<_i2.GetSmartMachineStatusResponse> getSmartMachineStatus() =>
+  _i9.Future<_i2.GetSmartMachineStatusResponse> getSmartMachineStatus() =>
       (super.noSuchMethod(
         Invocation.method(#getSmartMachineStatus, []),
-        returnValue: _i8.Future<_i2.GetSmartMachineStatusResponse>.value(
+        returnValue: _i9.Future<_i2.GetSmartMachineStatusResponse>.value(
           _FakeGetSmartMachineStatusResponse_3(
             this,
             Invocation.method(#getSmartMachineStatus, []),
           ),
         ),
-      ) as _i8.Future<_i2.GetSmartMachineStatusResponse>);
+      ) as _i9.Future<_i2.GetSmartMachineStatusResponse>);
 
   @override
-  _i8.Future<void> setNetworkCredentials({
+  _i9.Future<void> setNetworkCredentials({
     _i2.NetworkType? type = _i2.NetworkType.wifi,
     String? ssid,
     String? psk,
@@ -531,12 +563,12 @@ class MockProvisioningClient extends _i1.Mock
       #ssid: ssid,
       #psk: psk,
     }),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> setSmartMachineCredentials({
+  _i9.Future<void> setSmartMachineCredentials({
     required String? id,
     String? secret,
     String? apiKeyId,
@@ -550,24 +582,24 @@ class MockProvisioningClient extends _i1.Mock
       #apiKey: apiKey,
       #appAddress: appAddress,
     }),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<Iterable<_i2.NetworkInfo>> getNetworkList() => (super.noSuchMethod(
+  _i9.Future<Iterable<_i2.NetworkInfo>> getNetworkList() => (super.noSuchMethod(
     Invocation.method(#getNetworkList, []),
-    returnValue: _i8.Future<Iterable<_i2.NetworkInfo>>.value(
+    returnValue: _i9.Future<Iterable<_i2.NetworkInfo>>.value(
       <_i2.NetworkInfo>[],
     ),
-  ) as _i8.Future<Iterable<_i2.NetworkInfo>>);
+  ) as _i9.Future<Iterable<_i2.NetworkInfo>>);
 
   @override
-  _i8.Future<void> exitProvisioning() => (super.noSuchMethod(
+  _i9.Future<void> exitProvisioning() => (super.noSuchMethod(
     Invocation.method(#exitProvisioning, []),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 }
 
 /// A class which mocks [AppClient].
@@ -579,83 +611,83 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
   }
 
   @override
-  _i8.Future<List<_i4.LocationSummary>> listMachineSummaries(
+  _i9.Future<List<_i4.LocationSummary>> listMachineSummaries(
     String? organizationId,
   ) => (super.noSuchMethod(
     Invocation.method(#listMachineSummaries, [organizationId]),
-    returnValue: _i8.Future<List<_i4.LocationSummary>>.value(
+    returnValue: _i9.Future<List<_i4.LocationSummary>>.value(
       <_i4.LocationSummary>[],
     ),
-  ) as _i8.Future<List<_i4.LocationSummary>>);
+  ) as _i9.Future<List<_i4.LocationSummary>>);
 
   @override
-  _i8.Future<String> getUserIdByEmail(String? email) => (super.noSuchMethod(
+  _i9.Future<String> getUserIdByEmail(String? email) => (super.noSuchMethod(
     Invocation.method(#getUserIdByEmail, [email]),
-    returnValue: _i8.Future<String>.value(
-      _i10.dummyValue<String>(
+    returnValue: _i9.Future<String>.value(
+      _i11.dummyValue<String>(
         this,
         Invocation.method(#getUserIdByEmail, [email]),
       ),
     ),
-  ) as _i8.Future<String>);
+  ) as _i9.Future<String>);
 
   @override
-  _i8.Future<_i4.Organization> createOrganization(String? name) =>
+  _i9.Future<_i4.Organization> createOrganization(String? name) =>
       (super.noSuchMethod(
         Invocation.method(#createOrganization, [name]),
-        returnValue: _i8.Future<_i4.Organization>.value(
+        returnValue: _i9.Future<_i4.Organization>.value(
           _FakeOrganization_11(
             this,
             Invocation.method(#createOrganization, [name]),
           ),
         ),
-      ) as _i8.Future<_i4.Organization>);
+      ) as _i9.Future<_i4.Organization>);
 
   @override
-  _i8.Future<List<_i4.Organization>> listOrganizations() => (super.noSuchMethod(
+  _i9.Future<List<_i4.Organization>> listOrganizations() => (super.noSuchMethod(
     Invocation.method(#listOrganizations, []),
-    returnValue: _i8.Future<List<_i4.Organization>>.value(<_i4.Organization>[]),
-  ) as _i8.Future<List<_i4.Organization>>);
+    returnValue: _i9.Future<List<_i4.Organization>>.value(<_i4.Organization>[]),
+  ) as _i9.Future<List<_i4.Organization>>);
 
   @override
-  _i8.Future<List<_i4.OrganizationIdentity>>
+  _i9.Future<List<_i4.OrganizationIdentity>>
   getOrganizationsWithAccessToLocation(String? locationId) =>
       (super.noSuchMethod(
         Invocation.method(#getOrganizationsWithAccessToLocation, [locationId]),
-        returnValue: _i8.Future<List<_i4.OrganizationIdentity>>.value(
+        returnValue: _i9.Future<List<_i4.OrganizationIdentity>>.value(
           <_i4.OrganizationIdentity>[],
         ),
-      ) as _i8.Future<List<_i4.OrganizationIdentity>>);
+      ) as _i9.Future<List<_i4.OrganizationIdentity>>);
 
   @override
-  _i8.Future<List<_i4.OrgDetails>> listOrganizationsByUser(String? userId) =>
+  _i9.Future<List<_i4.OrgDetails>> listOrganizationsByUser(String? userId) =>
       (super.noSuchMethod(
         Invocation.method(#listOrganizationsByUser, [userId]),
-        returnValue: _i8.Future<List<_i4.OrgDetails>>.value(<_i4.OrgDetails>[]),
-      ) as _i8.Future<List<_i4.OrgDetails>>);
+        returnValue: _i9.Future<List<_i4.OrgDetails>>.value(<_i4.OrgDetails>[]),
+      ) as _i9.Future<List<_i4.OrgDetails>>);
 
   @override
-  _i8.Future<_i4.Organization> getOrganization(String? organizationId) =>
+  _i9.Future<_i4.Organization> getOrganization(String? organizationId) =>
       (super.noSuchMethod(
         Invocation.method(#getOrganization, [organizationId]),
-        returnValue: _i8.Future<_i4.Organization>.value(
+        returnValue: _i9.Future<_i4.Organization>.value(
           _FakeOrganization_11(
             this,
             Invocation.method(#getOrganization, [organizationId]),
           ),
         ),
-      ) as _i8.Future<_i4.Organization>);
+      ) as _i9.Future<_i4.Organization>);
 
   @override
-  _i8.Future<bool> getOrganizationNamespaceAvailability(
+  _i9.Future<bool> getOrganizationNamespaceAvailability(
     String? publicNamespace,
   ) => (super.noSuchMethod(
     Invocation.method(#getOrganizationNamespaceAvailability, [publicNamespace]),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  _i8.Future<_i4.Organization> updateOrganization(
+  _i9.Future<_i4.Organization> updateOrganization(
     String? organizationId, {
     String? name,
     String? publicNamespace,
@@ -674,7 +706,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         #defaultFragments: defaultFragments,
       },
     ),
-    returnValue: _i8.Future<_i4.Organization>.value(
+    returnValue: _i9.Future<_i4.Organization>.value(
       _FakeOrganization_11(
         this,
         Invocation.method(
@@ -690,31 +722,31 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.Organization>);
+  ) as _i9.Future<_i4.Organization>);
 
   @override
-  _i8.Future<void> deleteOrganization(String? organizationId) =>
+  _i9.Future<void> deleteOrganization(String? organizationId) =>
       (super.noSuchMethod(
         Invocation.method(#deleteOrganization, [organizationId]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.ListOrganizationMembersResponse> listOrganizationMembers(
+  _i9.Future<_i4.ListOrganizationMembersResponse> listOrganizationMembers(
     String? organizationId,
   ) => (super.noSuchMethod(
     Invocation.method(#listOrganizationMembers, [organizationId]),
-    returnValue: _i8.Future<_i4.ListOrganizationMembersResponse>.value(
+    returnValue: _i9.Future<_i4.ListOrganizationMembersResponse>.value(
       _FakeListOrganizationMembersResponse_12(
         this,
         Invocation.method(#listOrganizationMembers, [organizationId]),
       ),
     ),
-  ) as _i8.Future<_i4.ListOrganizationMembersResponse>);
+  ) as _i9.Future<_i4.ListOrganizationMembersResponse>);
 
   @override
-  _i8.Future<_i4.OrganizationInvite> createOrganizationInvite(
+  _i9.Future<_i4.OrganizationInvite> createOrganizationInvite(
     String? organizationId,
     String? email,
     List<_i2.ViamAuthorization>? authorizations, {
@@ -725,7 +757,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [organizationId, email, authorizations],
       {#sendEmailInvite: sendEmailInvite},
     ),
-    returnValue: _i8.Future<_i4.OrganizationInvite>.value(
+    returnValue: _i9.Future<_i4.OrganizationInvite>.value(
       _FakeOrganizationInvite_13(
         this,
         Invocation.method(
@@ -735,10 +767,10 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.OrganizationInvite>);
+  ) as _i9.Future<_i4.OrganizationInvite>);
 
   @override
-  _i8.Future<_i4.OrganizationInvite> updateOrganizationInviteAuthorizations(
+  _i9.Future<_i4.OrganizationInvite> updateOrganizationInviteAuthorizations(
     String? organizationId,
     String? email,
     List<_i2.ViamAuthorization>? addAuthorizations,
@@ -750,7 +782,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       addAuthorizations,
       removeAuthorizations,
     ]),
-    returnValue: _i8.Future<_i4.OrganizationInvite>.value(
+    returnValue: _i9.Future<_i4.OrganizationInvite>.value(
       _FakeOrganizationInvite_13(
         this,
         Invocation.method(#updateOrganizationInviteAuthorizations, [
@@ -761,30 +793,30 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ]),
       ),
     ),
-  ) as _i8.Future<_i4.OrganizationInvite>);
+  ) as _i9.Future<_i4.OrganizationInvite>);
 
   @override
-  _i8.Future<void> deleteOrganizationMember(
+  _i9.Future<void> deleteOrganizationMember(
     String? organizationId,
     String? userId,
   ) => (super.noSuchMethod(
     Invocation.method(#deleteOrganizationMember, [organizationId, userId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> deleteOrganizationInvite(
+  _i9.Future<void> deleteOrganizationInvite(
     String? organizationId,
     String? email,
   ) => (super.noSuchMethod(
     Invocation.method(#deleteOrganizationInvite, [organizationId, email]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.OrganizationInvite> resendOrganizationInvite(
+  _i9.Future<_i4.OrganizationInvite> resendOrganizationInvite(
     String? organizationId,
     String? email, {
     bool? sendEmailInvite = true,
@@ -794,7 +826,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [organizationId, email],
       {#sendEmailInvite: sendEmailInvite},
     ),
-    returnValue: _i8.Future<_i4.OrganizationInvite>.value(
+    returnValue: _i9.Future<_i4.OrganizationInvite>.value(
       _FakeOrganizationInvite_13(
         this,
         Invocation.method(
@@ -804,10 +836,10 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.OrganizationInvite>);
+  ) as _i9.Future<_i4.OrganizationInvite>);
 
   @override
-  _i8.Future<_i4.Location> createLocation(
+  _i9.Future<_i4.Location> createLocation(
     String? organizationId,
     String? name, {
     String? parentLocationId,
@@ -817,7 +849,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [organizationId, name],
       {#parentLocationId: parentLocationId},
     ),
-    returnValue: _i8.Future<_i4.Location>.value(
+    returnValue: _i9.Future<_i4.Location>.value(
       _FakeLocation_14(
         this,
         Invocation.method(
@@ -827,19 +859,19 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.Location>);
+  ) as _i9.Future<_i4.Location>);
 
   @override
-  _i8.Future<_i4.Location> getLocation(String? locationId) =>
+  _i9.Future<_i4.Location> getLocation(String? locationId) =>
       (super.noSuchMethod(
         Invocation.method(#getLocation, [locationId]),
-        returnValue: _i8.Future<_i4.Location>.value(
+        returnValue: _i9.Future<_i4.Location>.value(
           _FakeLocation_14(this, Invocation.method(#getLocation, [locationId])),
         ),
-      ) as _i8.Future<_i4.Location>);
+      ) as _i9.Future<_i4.Location>);
 
   @override
-  _i8.Future<_i4.Location> updateLocation(
+  _i9.Future<_i4.Location> updateLocation(
     String? locationId, {
     String? name,
     String? parentLocationId,
@@ -850,7 +882,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [locationId],
       {#name: name, #parentLocationId: parentLocationId, #region: region},
     ),
-    returnValue: _i8.Future<_i4.Location>.value(
+    returnValue: _i9.Future<_i4.Location>.value(
       _FakeLocation_14(
         this,
         Invocation.method(
@@ -860,106 +892,106 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.Location>);
+  ) as _i9.Future<_i4.Location>);
 
   @override
-  _i8.Future<void> deleteLocation(String? locationId) => (super.noSuchMethod(
+  _i9.Future<void> deleteLocation(String? locationId) => (super.noSuchMethod(
     Invocation.method(#deleteLocation, [locationId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.Location>> listLocations(String? organizationId) =>
+  _i9.Future<List<_i4.Location>> listLocations(String? organizationId) =>
       (super.noSuchMethod(
         Invocation.method(#listLocations, [organizationId]),
-        returnValue: _i8.Future<List<_i4.Location>>.value(<_i4.Location>[]),
-      ) as _i8.Future<List<_i4.Location>>);
+        returnValue: _i9.Future<List<_i4.Location>>.value(<_i4.Location>[]),
+      ) as _i9.Future<List<_i4.Location>>);
 
   @override
-  _i8.Future<void> shareLocation(String? locationId, String? organizationId) =>
+  _i9.Future<void> shareLocation(String? locationId, String? organizationId) =>
       (super.noSuchMethod(
         Invocation.method(#shareLocation, [locationId, organizationId]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> unshareLocation(
+  _i9.Future<void> unshareLocation(
     String? locationId,
     String? organizationId,
   ) => (super.noSuchMethod(
     Invocation.method(#unshareLocation, [locationId, organizationId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.LocationAuth> locationAuth(String? locationId) =>
+  _i9.Future<_i4.LocationAuth> locationAuth(String? locationId) =>
       (super.noSuchMethod(
         Invocation.method(#locationAuth, [locationId]),
-        returnValue: _i8.Future<_i4.LocationAuth>.value(
+        returnValue: _i9.Future<_i4.LocationAuth>.value(
           _FakeLocationAuth_15(
             this,
             Invocation.method(#locationAuth, [locationId]),
           ),
         ),
-      ) as _i8.Future<_i4.LocationAuth>);
+      ) as _i9.Future<_i4.LocationAuth>);
 
   @override
-  _i8.Future<_i4.LocationAuth> createLocationSecret(String? locationId) =>
+  _i9.Future<_i4.LocationAuth> createLocationSecret(String? locationId) =>
       (super.noSuchMethod(
         Invocation.method(#createLocationSecret, [locationId]),
-        returnValue: _i8.Future<_i4.LocationAuth>.value(
+        returnValue: _i9.Future<_i4.LocationAuth>.value(
           _FakeLocationAuth_15(
             this,
             Invocation.method(#createLocationSecret, [locationId]),
           ),
         ),
-      ) as _i8.Future<_i4.LocationAuth>);
+      ) as _i9.Future<_i4.LocationAuth>);
 
   @override
-  _i8.Future<void> deleteLocationSecret(String? locationId, String? secretId) =>
+  _i9.Future<void> deleteLocationSecret(String? locationId, String? secretId) =>
       (super.noSuchMethod(
         Invocation.method(#deleteLocationSecret, [locationId, secretId]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.Robot> getRobot(String? robotId) => (super.noSuchMethod(
+  _i9.Future<_i4.Robot> getRobot(String? robotId) => (super.noSuchMethod(
     Invocation.method(#getRobot, [robotId]),
-    returnValue: _i8.Future<_i4.Robot>.value(
+    returnValue: _i9.Future<_i4.Robot>.value(
       _FakeRobot_4(this, Invocation.method(#getRobot, [robotId])),
     ),
-  ) as _i8.Future<_i4.Robot>);
+  ) as _i9.Future<_i4.Robot>);
 
   @override
-  _i8.Future<List<_i4.RoverRentalRobot>> getRoverRentalRobots(String? orgId) =>
+  _i9.Future<List<_i4.RoverRentalRobot>> getRoverRentalRobots(String? orgId) =>
       (super.noSuchMethod(
         Invocation.method(#getRoverRentalRobots, [orgId]),
-        returnValue: _i8.Future<List<_i4.RoverRentalRobot>>.value(
+        returnValue: _i9.Future<List<_i4.RoverRentalRobot>>.value(
           <_i4.RoverRentalRobot>[],
         ),
-      ) as _i8.Future<List<_i4.RoverRentalRobot>>);
+      ) as _i9.Future<List<_i4.RoverRentalRobot>>);
 
   @override
-  _i8.Future<List<_i4.RobotPart>> listRobotParts(String? robotId) =>
+  _i9.Future<List<_i4.RobotPart>> listRobotParts(String? robotId) =>
       (super.noSuchMethod(
         Invocation.method(#listRobotParts, [robotId]),
-        returnValue: _i8.Future<List<_i4.RobotPart>>.value(<_i4.RobotPart>[]),
-      ) as _i8.Future<List<_i4.RobotPart>>);
+        returnValue: _i9.Future<List<_i4.RobotPart>>.value(<_i4.RobotPart>[]),
+      ) as _i9.Future<List<_i4.RobotPart>>);
 
   @override
-  _i8.Future<_i4.RobotPart> getRobotPart(String? partId) => (super.noSuchMethod(
+  _i9.Future<_i4.RobotPart> getRobotPart(String? partId) => (super.noSuchMethod(
     Invocation.method(#getRobotPart, [partId]),
-    returnValue: _i8.Future<_i4.RobotPart>.value(
+    returnValue: _i9.Future<_i4.RobotPart>.value(
       _FakeRobotPart_16(this, Invocation.method(#getRobotPart, [partId])),
     ),
-  ) as _i8.Future<_i4.RobotPart>);
+  ) as _i9.Future<_i4.RobotPart>);
 
   @override
-  _i8.Future<_i4.GetRobotPartLogsResponse> getLogs(
+  _i9.Future<_i4.GetRobotPartLogsResponse> getLogs(
     String? partId, {
     String? filter,
     String? pageToken,
@@ -982,7 +1014,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         #source: source,
       },
     ),
-    returnValue: _i8.Future<_i4.GetRobotPartLogsResponse>.value(
+    returnValue: _i9.Future<_i4.GetRobotPartLogsResponse>.value(
       _FakeGetRobotPartLogsResponse_17(
         this,
         Invocation.method(
@@ -1000,10 +1032,10 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.GetRobotPartLogsResponse>);
+  ) as _i9.Future<_i4.GetRobotPartLogsResponse>);
 
   @override
-  _i8.Stream<List<_i11.LogEntry>> tailLogs(
+  _i9.Stream<List<_i12.LogEntry>> tailLogs(
     String? partId, {
     bool? errorsOnly = false,
     String? filter,
@@ -1013,20 +1045,28 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [partId],
       {#errorsOnly: errorsOnly, #filter: filter},
     ),
-    returnValue: _i8.Stream<List<_i11.LogEntry>>.empty(),
-  ) as _i8.Stream<List<_i11.LogEntry>>);
+    returnValue: _i9.Stream<List<_i12.LogEntry>>.empty(),
+  ) as _i9.Stream<List<_i12.LogEntry>>);
 
   @override
-  _i8.Future<List<_i4.RobotPartHistoryEntry>> getRobotPartHistory(String? id) =>
-      (super.noSuchMethod(
-        Invocation.method(#getRobotPartHistory, [id]),
-        returnValue: _i8.Future<List<_i4.RobotPartHistoryEntry>>.value(
-          <_i4.RobotPartHistoryEntry>[],
-        ),
-      ) as _i8.Future<List<_i4.RobotPartHistoryEntry>>);
+  _i9.Future<List<_i4.RobotPartHistoryEntry>> getRobotPartHistory(
+    String? id, {
+    DateTime? start,
+    DateTime? end,
+    int? pageLimit,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #getRobotPartHistory,
+      [id],
+      {#start: start, #end: end, #pageLimit: pageLimit},
+    ),
+    returnValue: _i9.Future<List<_i4.RobotPartHistoryEntry>>.value(
+      <_i4.RobotPartHistoryEntry>[],
+    ),
+  ) as _i9.Future<List<_i4.RobotPartHistoryEntry>>);
 
   @override
-  _i8.Future<_i4.RobotPart> updateRobotPart(
+  _i9.Future<_i4.RobotPart> updateRobotPart(
     String? partId,
     String? name,
     Map<String, dynamic>? robotConfig, {
@@ -1037,7 +1077,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [partId, name, robotConfig],
       {#lastKnownUpdate: lastKnownUpdate},
     ),
-    returnValue: _i8.Future<_i4.RobotPart>.value(
+    returnValue: _i9.Future<_i4.RobotPart>.value(
       _FakeRobotPart_16(
         this,
         Invocation.method(
@@ -1047,111 +1087,154 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.RobotPart>);
+  ) as _i9.Future<_i4.RobotPart>);
 
   @override
-  _i8.Future<String> newRobotPart(String? robotId, String? partName) =>
+  _i9.Future<List<_i4.ConfigPropertyChangeResult>> setConfigProperty(
+    String? robotPartId,
+    List<_i4.ConfigPropertyChange>? propertyChanges,
+  ) => (super.noSuchMethod(
+    Invocation.method(#setConfigProperty, [robotPartId, propertyChanges]),
+    returnValue: _i9.Future<List<_i4.ConfigPropertyChangeResult>>.value(
+      <_i4.ConfigPropertyChangeResult>[],
+    ),
+  ) as _i9.Future<List<_i4.ConfigPropertyChangeResult>>);
+
+  @override
+  _i9.Future<String> newRobotPart(String? robotId, String? partName) =>
       (super.noSuchMethod(
         Invocation.method(#newRobotPart, [robotId, partName]),
-        returnValue: _i8.Future<String>.value(
-          _i10.dummyValue<String>(
+        returnValue: _i9.Future<String>.value(
+          _i11.dummyValue<String>(
             this,
             Invocation.method(#newRobotPart, [robotId, partName]),
           ),
         ),
-      ) as _i8.Future<String>);
+      ) as _i9.Future<String>);
 
   @override
-  _i8.Future<void> deleteRobotPart(String? partId) => (super.noSuchMethod(
+  _i9.Future<void> deleteRobotPart(String? partId) => (super.noSuchMethod(
     Invocation.method(#deleteRobotPart, [partId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.APIKeyWithAuthorizations>> getRobotApiKeys(
+  _i9.Future<List<_i4.APIKeyWithAuthorizations>> getRobotApiKeys(
     String? robotId,
   ) => (super.noSuchMethod(
     Invocation.method(#getRobotApiKeys, [robotId]),
-    returnValue: _i8.Future<List<_i4.APIKeyWithAuthorizations>>.value(
+    returnValue: _i9.Future<List<_i4.APIKeyWithAuthorizations>>.value(
       <_i4.APIKeyWithAuthorizations>[],
     ),
-  ) as _i8.Future<List<_i4.APIKeyWithAuthorizations>>);
+  ) as _i9.Future<List<_i4.APIKeyWithAuthorizations>>);
 
   @override
-  _i8.Future<void> markPartAsMain(String? partId) => (super.noSuchMethod(
+  _i9.Future<void> markPartAsMain(String? partId) => (super.noSuchMethod(
     Invocation.method(#markPartAsMain, [partId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> markPartForRestart(String? partId) => (super.noSuchMethod(
+  _i9.Future<void> markPartForRestart(String? partId) => (super.noSuchMethod(
     Invocation.method(#markPartForRestart, [partId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.RobotPart> createRobotPartSecret(String? partId) =>
+  _i9.Future<_i4.RobotPart> createRobotPartSecret(String? partId) =>
       (super.noSuchMethod(
         Invocation.method(#createRobotPartSecret, [partId]),
-        returnValue: _i8.Future<_i4.RobotPart>.value(
+        returnValue: _i9.Future<_i4.RobotPart>.value(
           _FakeRobotPart_16(
             this,
             Invocation.method(#createRobotPartSecret, [partId]),
           ),
         ),
-      ) as _i8.Future<_i4.RobotPart>);
+      ) as _i9.Future<_i4.RobotPart>);
 
   @override
-  _i8.Future<void> deleteRobotPartSecret(String? partId, String? secretId) =>
+  _i9.Future<void> deleteRobotPartSecret(String? partId, String? secretId) =>
       (super.noSuchMethod(
         Invocation.method(#deleteRobotPartSecret, [partId, secretId]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.Robot>> listRobots(String? locationId) =>
+  _i9.Future<List<_i4.Robot>> listRobots(String? locationId) =>
       (super.noSuchMethod(
         Invocation.method(#listRobots, [locationId]),
-        returnValue: _i8.Future<List<_i4.Robot>>.value(<_i4.Robot>[]),
-      ) as _i8.Future<List<_i4.Robot>>);
+        returnValue: _i9.Future<List<_i4.Robot>>.value(<_i4.Robot>[]),
+      ) as _i9.Future<List<_i4.Robot>>);
 
   @override
-  _i8.Future<String> newMachine(String? name, String? locationId) =>
+  _i9.Future<List<_i4.Robot>> listRobotsForLocations(
+    List<String>? locationIds,
+  ) => (super.noSuchMethod(
+    Invocation.method(#listRobotsForLocations, [locationIds]),
+    returnValue: _i9.Future<List<_i4.Robot>>.value(<_i4.Robot>[]),
+  ) as _i9.Future<List<_i4.Robot>>);
+
+  @override
+  _i9.Future<String> newMachine(String? name, String? locationId) =>
       (super.noSuchMethod(
         Invocation.method(#newMachine, [name, locationId]),
-        returnValue: _i8.Future<String>.value(
-          _i10.dummyValue<String>(
+        returnValue: _i9.Future<String>.value(
+          _i11.dummyValue<String>(
             this,
             Invocation.method(#newMachine, [name, locationId]),
           ),
         ),
-      ) as _i8.Future<String>);
+      ) as _i9.Future<String>);
 
   @override
-  _i8.Future<_i4.Robot> updateRobot(
+  _i9.Future<_i4.Robot> updateRobot(
     String? id,
     String? name,
     String? location,
   ) => (super.noSuchMethod(
     Invocation.method(#updateRobot, [id, name, location]),
-    returnValue: _i8.Future<_i4.Robot>.value(
+    returnValue: _i9.Future<_i4.Robot>.value(
       _FakeRobot_4(this, Invocation.method(#updateRobot, [id, name, location])),
     ),
-  ) as _i8.Future<_i4.Robot>);
+  ) as _i9.Future<_i4.Robot>);
 
   @override
-  _i8.Future<void> deleteRobot(String? id) => (super.noSuchMethod(
+  _i9.Future<void> deleteRobot(String? id) => (super.noSuchMethod(
     Invocation.method(#deleteRobot, [id]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.Fragment>> listFragments(
+  _i9.Future<void> addFavoriteMachine(String? machineId) => (super.noSuchMethod(
+    Invocation.method(#addFavoriteMachine, [machineId]),
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<void> removeFavoriteMachine(String? machineId) =>
+      (super.noSuchMethod(
+        Invocation.method(#removeFavoriteMachine, [machineId]),
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<List<_i4.FavoriteMachine>> listFavoriteMachines() =>
+      (super.noSuchMethod(
+        Invocation.method(#listFavoriteMachines, []),
+        returnValue: _i9.Future<List<_i4.FavoriteMachine>>.value(
+          <_i4.FavoriteMachine>[],
+        ),
+      ) as _i9.Future<List<_i4.FavoriteMachine>>);
+
+  @override
+  _i9.Future<List<_i4.Fragment>> listFragments(
     String? organizationId,
     bool? showPublic, {
     List<_i4.FragmentVisibility>? fragmentVisibility,
@@ -1161,34 +1244,34 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [organizationId, showPublic],
       {#fragmentVisibility: fragmentVisibility},
     ),
-    returnValue: _i8.Future<List<_i4.Fragment>>.value(<_i4.Fragment>[]),
-  ) as _i8.Future<List<_i4.Fragment>>);
+    returnValue: _i9.Future<List<_i4.Fragment>>.value(<_i4.Fragment>[]),
+  ) as _i9.Future<List<_i4.Fragment>>);
 
   @override
-  _i8.Future<_i4.Fragment> getFragment(String? id) => (super.noSuchMethod(
+  _i9.Future<_i4.Fragment> getFragment(String? id) => (super.noSuchMethod(
     Invocation.method(#getFragment, [id]),
-    returnValue: _i8.Future<_i4.Fragment>.value(
+    returnValue: _i9.Future<_i4.Fragment>.value(
       _FakeFragment_18(this, Invocation.method(#getFragment, [id])),
     ),
-  ) as _i8.Future<_i4.Fragment>);
+  ) as _i9.Future<_i4.Fragment>);
 
   @override
-  _i8.Future<_i4.Fragment> createFragment(
+  _i9.Future<_i4.Fragment> createFragment(
     String? name,
     Map<String, dynamic>? config,
     String? organizationId,
   ) => (super.noSuchMethod(
     Invocation.method(#createFragment, [name, config, organizationId]),
-    returnValue: _i8.Future<_i4.Fragment>.value(
+    returnValue: _i9.Future<_i4.Fragment>.value(
       _FakeFragment_18(
         this,
         Invocation.method(#createFragment, [name, config, organizationId]),
       ),
     ),
-  ) as _i8.Future<_i4.Fragment>);
+  ) as _i9.Future<_i4.Fragment>);
 
   @override
-  _i8.Future<_i4.Fragment> updateFragment(
+  _i9.Future<_i4.Fragment> updateFragment(
     String? id,
     String? name,
     Map<String, dynamic>? config, {
@@ -1205,7 +1288,7 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         #lastKnownUpdate: lastKnownUpdate,
       },
     ),
-    returnValue: _i8.Future<_i4.Fragment>.value(
+    returnValue: _i9.Future<_i4.Fragment>.value(
       _FakeFragment_18(
         this,
         Invocation.method(
@@ -1219,43 +1302,43 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ),
       ),
     ),
-  ) as _i8.Future<_i4.Fragment>);
+  ) as _i9.Future<_i4.Fragment>);
 
   @override
-  _i8.Future<void> deleteFragment(String? id) => (super.noSuchMethod(
+  _i9.Future<void> deleteFragment(String? id) => (super.noSuchMethod(
     Invocation.method(#deleteFragment, [id]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> addRole(_i2.ViamAuthorization? authorization) =>
+  _i9.Future<void> addRole(_i2.ViamAuthorization? authorization) =>
       (super.noSuchMethod(
         Invocation.method(#addRole, [authorization]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> removeRole(_i2.ViamAuthorization? authorization) =>
+  _i9.Future<void> removeRole(_i2.ViamAuthorization? authorization) =>
       (super.noSuchMethod(
         Invocation.method(#removeRole, [authorization]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> changeRole(
+  _i9.Future<void> changeRole(
     _i2.ViamAuthorization? oldAuthorization,
     _i2.ViamAuthorization? newAuthorization,
   ) => (super.noSuchMethod(
     Invocation.method(#changeRole, [oldAuthorization, newAuthorization]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.Authorization>> listAuthorizations(
+  _i9.Future<List<_i4.Authorization>> listAuthorizations(
     String? organizationId, {
     List<String>? resourceIds = const [],
   }) => (super.noSuchMethod(
@@ -1264,13 +1347,13 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       [organizationId],
       {#resourceIds: resourceIds},
     ),
-    returnValue: _i8.Future<List<_i4.Authorization>>.value(
+    returnValue: _i9.Future<List<_i4.Authorization>>.value(
       <_i4.Authorization>[],
     ),
-  ) as _i8.Future<List<_i4.Authorization>>);
+  ) as _i9.Future<List<_i4.Authorization>>);
 
   @override
-  _i8.Future<List<_i2.Permission>> checkPermissions(
+  _i9.Future<List<_i2.Permission>> checkPermissions(
     _i2.ResourceType? resourceType,
     String? resourceId,
     List<_i2.Permission>? permissions,
@@ -1280,36 +1363,36 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       resourceId,
       permissions,
     ]),
-    returnValue: _i8.Future<List<_i2.Permission>>.value(<_i2.Permission>[]),
-  ) as _i8.Future<List<_i2.Permission>>);
+    returnValue: _i9.Future<List<_i2.Permission>>.value(<_i2.Permission>[]),
+  ) as _i9.Future<List<_i2.Permission>>);
 
   @override
-  _i8.Future<_i4.RegistryItem> getRegistryItem(String? itemId) =>
+  _i9.Future<_i4.RegistryItem> getRegistryItem(String? itemId) =>
       (super.noSuchMethod(
         Invocation.method(#getRegistryItem, [itemId]),
-        returnValue: _i8.Future<_i4.RegistryItem>.value(
+        returnValue: _i9.Future<_i4.RegistryItem>.value(
           _FakeRegistryItem_19(
             this,
             Invocation.method(#getRegistryItem, [itemId]),
           ),
         ),
-      ) as _i8.Future<_i4.RegistryItem>);
+      ) as _i9.Future<_i4.RegistryItem>);
 
   @override
-  _i8.Future<void> createRegistryItem(
+  _i9.Future<void> createRegistryItem(
     String? organizationId,
     String? name,
-    _i12.PackageType? type,
+    _i13.PackageType? type,
   ) => (super.noSuchMethod(
     Invocation.method(#createRegistryItem, [organizationId, name, type]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> updateRegistryItem(
+  _i9.Future<void> updateRegistryItem(
     String? itemId,
-    _i12.PackageType? type,
+    _i13.PackageType? type,
     String? description,
     _i4.Visibility? visibility,
   ) => (super.noSuchMethod(
@@ -1319,13 +1402,13 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       description,
       visibility,
     ]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.RegistryItem>> listRegistryItems(
-    List<_i12.PackageType>? types,
+  _i9.Future<List<_i4.RegistryItem>> listRegistryItems(
+    List<_i13.PackageType>? types,
     List<_i4.Visibility>? visibilities,
     List<String>? platforms,
     List<_i4.RegistryItemStatus>? statuses, {
@@ -1342,32 +1425,32 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         #pageToken: pageToken,
       },
     ),
-    returnValue: _i8.Future<List<_i4.RegistryItem>>.value(<_i4.RegistryItem>[]),
-  ) as _i8.Future<List<_i4.RegistryItem>>);
+    returnValue: _i9.Future<List<_i4.RegistryItem>>.value(<_i4.RegistryItem>[]),
+  ) as _i9.Future<List<_i4.RegistryItem>>);
 
   @override
-  _i8.Future<void> deleteRegistryItem(String? itemId) => (super.noSuchMethod(
+  _i9.Future<void> deleteRegistryItem(String? itemId) => (super.noSuchMethod(
     Invocation.method(#deleteRegistryItem, [itemId]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.CreateModuleResponse> createModule(
+  _i9.Future<_i4.CreateModuleResponse> createModule(
     String? organizationId,
     String? name,
   ) => (super.noSuchMethod(
     Invocation.method(#createModule, [organizationId, name]),
-    returnValue: _i8.Future<_i4.CreateModuleResponse>.value(
+    returnValue: _i9.Future<_i4.CreateModuleResponse>.value(
       _FakeCreateModuleResponse_20(
         this,
         Invocation.method(#createModule, [organizationId, name]),
       ),
     ),
-  ) as _i8.Future<_i4.CreateModuleResponse>);
+  ) as _i9.Future<_i4.CreateModuleResponse>);
 
   @override
-  _i8.Future<String> updateModule(
+  _i9.Future<String> updateModule(
     String? moduleId,
     _i4.Visibility? visibility,
     String? url,
@@ -1383,8 +1466,8 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
       models,
       entrypoint,
     ]),
-    returnValue: _i8.Future<String>.value(
-      _i10.dummyValue<String>(
+    returnValue: _i9.Future<String>.value(
+      _i11.dummyValue<String>(
         this,
         Invocation.method(#updateModule, [
           moduleId,
@@ -1396,179 +1479,354 @@ class MockAppClient extends _i1.Mock implements _i5.AppClient {
         ]),
       ),
     ),
-  ) as _i8.Future<String>);
+  ) as _i9.Future<String>);
 
   @override
-  _i8.Future<String> uploadModuleFile(
+  _i9.Future<String> uploadModuleFile(
     _i4.ModuleFileInfo? moduleFileInfo,
     List<int>? file,
   ) => (super.noSuchMethod(
     Invocation.method(#uploadModuleFile, [moduleFileInfo, file]),
-    returnValue: _i8.Future<String>.value(
-      _i10.dummyValue<String>(
+    returnValue: _i9.Future<String>.value(
+      _i11.dummyValue<String>(
         this,
         Invocation.method(#uploadModuleFile, [moduleFileInfo, file]),
       ),
     ),
-  ) as _i8.Future<String>);
+  ) as _i9.Future<String>);
 
   @override
-  _i8.Future<_i4.Module> getModule(String? moduleId) => (super.noSuchMethod(
+  _i9.Future<_i4.Module> getModule(String? moduleId) => (super.noSuchMethod(
     Invocation.method(#getModule, [moduleId]),
-    returnValue: _i8.Future<_i4.Module>.value(
+    returnValue: _i9.Future<_i4.Module>.value(
       _FakeModule_21(this, Invocation.method(#getModule, [moduleId])),
     ),
-  ) as _i8.Future<_i4.Module>);
+  ) as _i9.Future<_i4.Module>);
 
   @override
-  _i8.Future<List<_i4.Module>> listModules(String? organizationId) =>
+  _i9.Future<List<_i4.Module>> listModules(String? organizationId) =>
       (super.noSuchMethod(
         Invocation.method(#listModules, [organizationId]),
-        returnValue: _i8.Future<List<_i4.Module>>.value(<_i4.Module>[]),
-      ) as _i8.Future<List<_i4.Module>>);
+        returnValue: _i9.Future<List<_i4.Module>>.value(<_i4.Module>[]),
+      ) as _i9.Future<List<_i4.Module>>);
 
   @override
-  _i8.Future<_i4.CreateKeyResponse> createKey(
+  _i9.Future<_i4.CreateKeyResponse> createKey(
     List<_i2.ViamAuthorization>? authorizations,
     String? name,
   ) => (super.noSuchMethod(
     Invocation.method(#createKey, [authorizations, name]),
-    returnValue: _i8.Future<_i4.CreateKeyResponse>.value(
+    returnValue: _i9.Future<_i4.CreateKeyResponse>.value(
       _FakeCreateKeyResponse_22(
         this,
         Invocation.method(#createKey, [authorizations, name]),
       ),
     ),
-  ) as _i8.Future<_i4.CreateKeyResponse>);
+  ) as _i9.Future<_i4.CreateKeyResponse>);
 
   @override
-  _i8.Future<void> deleteKey(String? id) => (super.noSuchMethod(
+  _i9.Future<void> deleteKey(String? id) => (super.noSuchMethod(
     Invocation.method(#deleteKey, [id]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<List<_i4.APIKeyWithAuthorizations>> listKeys(String? orgId) =>
+  _i9.Future<List<_i4.APIKeyWithAuthorizations>> listKeys(String? orgId) =>
       (super.noSuchMethod(
         Invocation.method(#listKeys, [orgId]),
-        returnValue: _i8.Future<List<_i4.APIKeyWithAuthorizations>>.value(
+        returnValue: _i9.Future<List<_i4.APIKeyWithAuthorizations>>.value(
           <_i4.APIKeyWithAuthorizations>[],
         ),
-      ) as _i8.Future<List<_i4.APIKeyWithAuthorizations>>);
+      ) as _i9.Future<List<_i4.APIKeyWithAuthorizations>>);
 
   @override
-  _i8.Future<_i4.RotateKeyResponse> rotateKey(String? id) =>
+  _i9.Future<_i4.RotateKeyResponse> rotateKey(String? id) =>
       (super.noSuchMethod(
         Invocation.method(#rotateKey, [id]),
-        returnValue: _i8.Future<_i4.RotateKeyResponse>.value(
+        returnValue: _i9.Future<_i4.RotateKeyResponse>.value(
           _FakeRotateKeyResponse_23(this, Invocation.method(#rotateKey, [id])),
         ),
-      ) as _i8.Future<_i4.RotateKeyResponse>);
+      ) as _i9.Future<_i4.RotateKeyResponse>);
 
   @override
-  _i8.Future<_i4.CreateKeyFromExistingKeyAuthorizationsResponse>
+  _i9.Future<_i4.CreateKeyFromExistingKeyAuthorizationsResponse>
   createKeyFromExistingKeyAuthorizations(String? id) => (super.noSuchMethod(
     Invocation.method(#createKeyFromExistingKeyAuthorizations, [id]),
     returnValue:
-        _i8.Future<_i4.CreateKeyFromExistingKeyAuthorizationsResponse>.value(
+        _i9.Future<_i4.CreateKeyFromExistingKeyAuthorizationsResponse>.value(
           _FakeCreateKeyFromExistingKeyAuthorizationsResponse_24(
             this,
             Invocation.method(#createKeyFromExistingKeyAuthorizations, [id]),
           ),
         ),
-  ) as _i8.Future<_i4.CreateKeyFromExistingKeyAuthorizationsResponse>);
+  ) as _i9.Future<_i4.CreateKeyFromExistingKeyAuthorizationsResponse>);
 
   @override
-  _i8.Future<_i4.GetOrganizationMetadataResponse> getOrganizationMetadata(
+  _i9.Future<_i4.CreateOAuthAppUserResponse> createOAuthAppUser({
+    required String? orgId,
+    required String? applicationId,
+    required String? email,
+    required String? firstName,
+    required String? lastName,
+    required String? password,
+  }) => (super.noSuchMethod(
+    Invocation.method(#createOAuthAppUser, [], {
+      #orgId: orgId,
+      #applicationId: applicationId,
+      #email: email,
+      #firstName: firstName,
+      #lastName: lastName,
+      #password: password,
+    }),
+    returnValue: _i9.Future<_i4.CreateOAuthAppUserResponse>.value(
+      _FakeCreateOAuthAppUserResponse_25(
+        this,
+        Invocation.method(#createOAuthAppUser, [], {
+          #orgId: orgId,
+          #applicationId: applicationId,
+          #email: email,
+          #firstName: firstName,
+          #lastName: lastName,
+          #password: password,
+        }),
+      ),
+    ),
+  ) as _i9.Future<_i4.CreateOAuthAppUserResponse>);
+
+  @override
+  _i9.Future<_i4.GetOrganizationMetadataResponse> getOrganizationMetadata(
     String? organizationId,
   ) => (super.noSuchMethod(
     Invocation.method(#getOrganizationMetadata, [organizationId]),
-    returnValue: _i8.Future<_i4.GetOrganizationMetadataResponse>.value(
-      _FakeGetOrganizationMetadataResponse_25(
+    returnValue: _i9.Future<_i4.GetOrganizationMetadataResponse>.value(
+      _FakeGetOrganizationMetadataResponse_26(
         this,
         Invocation.method(#getOrganizationMetadata, [organizationId]),
       ),
     ),
-  ) as _i8.Future<_i4.GetOrganizationMetadataResponse>);
+  ) as _i9.Future<_i4.GetOrganizationMetadataResponse>);
 
   @override
-  _i8.Future<void> updateOrganizationMetadata(
+  _i9.Future<void> updateOrganizationMetadata(
     String? organizationId,
     Map<String, dynamic>? data,
   ) => (super.noSuchMethod(
     Invocation.method(#updateOrganizationMetadata, [organizationId, data]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.GetLocationMetadataResponse> getLocationMetadata(
+  _i9.Future<_i4.GetLocationMetadataResponse> getLocationMetadata(
     String? locationId,
   ) => (super.noSuchMethod(
     Invocation.method(#getLocationMetadata, [locationId]),
-    returnValue: _i8.Future<_i4.GetLocationMetadataResponse>.value(
-      _FakeGetLocationMetadataResponse_26(
+    returnValue: _i9.Future<_i4.GetLocationMetadataResponse>.value(
+      _FakeGetLocationMetadataResponse_27(
         this,
         Invocation.method(#getLocationMetadata, [locationId]),
       ),
     ),
-  ) as _i8.Future<_i4.GetLocationMetadataResponse>);
+  ) as _i9.Future<_i4.GetLocationMetadataResponse>);
 
   @override
-  _i8.Future<void> updateLocationMetadata(
+  _i9.Future<void> updateLocationMetadata(
     String? locationId,
     Map<String, dynamic>? data,
   ) => (super.noSuchMethod(
     Invocation.method(#updateLocationMetadata, [locationId, data]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.GetRobotMetadataResponse> getRobotMetadata(String? robotId) =>
+  _i9.Future<_i4.GetRobotMetadataResponse> getRobotMetadata(String? robotId) =>
       (super.noSuchMethod(
         Invocation.method(#getRobotMetadata, [robotId]),
-        returnValue: _i8.Future<_i4.GetRobotMetadataResponse>.value(
-          _FakeGetRobotMetadataResponse_27(
+        returnValue: _i9.Future<_i4.GetRobotMetadataResponse>.value(
+          _FakeGetRobotMetadataResponse_28(
             this,
             Invocation.method(#getRobotMetadata, [robotId]),
           ),
         ),
-      ) as _i8.Future<_i4.GetRobotMetadataResponse>);
+      ) as _i9.Future<_i4.GetRobotMetadataResponse>);
 
   @override
-  _i8.Future<void> updateRobotMetadata(
+  _i9.Future<void> updateRobotMetadata(
     String? robotId,
     Map<String, dynamic>? data,
   ) => (super.noSuchMethod(
     Invocation.method(#updateRobotMetadata, [robotId, data]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<_i4.GetRobotPartMetadataResponse> getRobotPartMetadata(
+  _i9.Future<_i4.GetRobotPartMetadataResponse> getRobotPartMetadata(
     String? robotPartId,
   ) => (super.noSuchMethod(
     Invocation.method(#getRobotPartMetadata, [robotPartId]),
-    returnValue: _i8.Future<_i4.GetRobotPartMetadataResponse>.value(
-      _FakeGetRobotPartMetadataResponse_28(
+    returnValue: _i9.Future<_i4.GetRobotPartMetadataResponse>.value(
+      _FakeGetRobotPartMetadataResponse_29(
         this,
         Invocation.method(#getRobotPartMetadata, [robotPartId]),
       ),
     ),
-  ) as _i8.Future<_i4.GetRobotPartMetadataResponse>);
+  ) as _i9.Future<_i4.GetRobotPartMetadataResponse>);
 
   @override
-  _i8.Future<void> updateRobotPartMetadata(
+  _i9.Future<void> updateRobotPartMetadata(
     String? robotPartId,
     Map<String, dynamic>? data,
   ) => (super.noSuchMethod(
     Invocation.method(#updateRobotPartMetadata, [robotPartId, data]),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<void> uploadDevicePushToken(
+    String? appId,
+    String? deviceUuid,
+    String? deviceToken,
+  ) => (super.noSuchMethod(
+    Invocation.method(#uploadDevicePushToken, [appId, deviceUuid, deviceToken]),
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<void> deleteDevicePushToken(String? appId, String? deviceUuid) =>
+      (super.noSuchMethod(
+        Invocation.method(#deleteDevicePushToken, [appId, deviceUuid]),
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<List<String>> getDevicePushTokens(String? appId) =>
+      (super.noSuchMethod(
+        Invocation.method(#getDevicePushTokens, [appId]),
+        returnValue: _i9.Future<List<String>>.value(<String>[]),
+      ) as _i9.Future<List<String>>);
+
+  @override
+  _i9.Stream<_i7.StreamAssistantTurnResponse> streamAssistantTurn({
+    String? conversationId,
+    _i7.AssistantConversationContext? context,
+    String? userMessage,
+    _i7.AssistantClientToolResult? clientToolResult,
+    String? model,
+    Iterable<_i7.AssistantClientToolDefinition>? clientTools,
+    String? clientInstructions,
+  }) => (super.noSuchMethod(
+    Invocation.method(#streamAssistantTurn, [], {
+      #conversationId: conversationId,
+      #context: context,
+      #userMessage: userMessage,
+      #clientToolResult: clientToolResult,
+      #model: model,
+      #clientTools: clientTools,
+      #clientInstructions: clientInstructions,
+    }),
+    returnValue: _i9.Stream<_i7.StreamAssistantTurnResponse>.empty(),
+  ) as _i9.Stream<_i7.StreamAssistantTurnResponse>);
+
+  @override
+  _i9.Future<void> stopAssistantTurn(String? conversationId) =>
+      (super.noSuchMethod(
+        Invocation.method(#stopAssistantTurn, [conversationId]),
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<_i7.ListAssistantConversationsResponse> listAssistantConversations(
+    String? organizationId, {
+    int? pageSize,
+    String? pageToken,
+    String? robotId,
+    String? fragmentId,
+    String? inlineModuleId,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #listAssistantConversations,
+      [organizationId],
+      {
+        #pageSize: pageSize,
+        #pageToken: pageToken,
+        #robotId: robotId,
+        #fragmentId: fragmentId,
+        #inlineModuleId: inlineModuleId,
+      },
+    ),
+    returnValue: _i9.Future<_i7.ListAssistantConversationsResponse>.value(
+      _FakeListAssistantConversationsResponse_30(
+        this,
+        Invocation.method(
+          #listAssistantConversations,
+          [organizationId],
+          {
+            #pageSize: pageSize,
+            #pageToken: pageToken,
+            #robotId: robotId,
+            #fragmentId: fragmentId,
+            #inlineModuleId: inlineModuleId,
+          },
+        ),
+      ),
+    ),
+  ) as _i9.Future<_i7.ListAssistantConversationsResponse>);
+
+  @override
+  _i9.Future<_i7.GetAssistantConversationResponse> getAssistantConversation(
+    String? conversationId,
+  ) => (super.noSuchMethod(
+    Invocation.method(#getAssistantConversation, [conversationId]),
+    returnValue: _i9.Future<_i7.GetAssistantConversationResponse>.value(
+      _FakeGetAssistantConversationResponse_31(
+        this,
+        Invocation.method(#getAssistantConversation, [conversationId]),
+      ),
+    ),
+  ) as _i9.Future<_i7.GetAssistantConversationResponse>);
+
+  @override
+  _i9.Future<_i7.ListAssistantModelsResponse> listAssistantModels(
+    String? organizationId,
+  ) => (super.noSuchMethod(
+    Invocation.method(#listAssistantModels, [organizationId]),
+    returnValue: _i9.Future<_i7.ListAssistantModelsResponse>.value(
+      _FakeListAssistantModelsResponse_32(
+        this,
+        Invocation.method(#listAssistantModels, [organizationId]),
+      ),
+    ),
+  ) as _i9.Future<_i7.ListAssistantModelsResponse>);
+
+  @override
+  _i9.Future<void> submitAssistantFeedback(
+    String? conversationId,
+    _i7.AssistantFeedbackGrade? grade, {
+    String? comment,
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #submitAssistantFeedback,
+      [conversationId, grade],
+      {#comment: comment},
+    ),
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
+
+  @override
+  _i9.Future<double> getAssistantUsage({
+    _i7.AssistantConversationContext? context,
+  }) => (super.noSuchMethod(
+    Invocation.method(#getAssistantUsage, [], {#context: context}),
+    returnValue: _i9.Future<double>.value(0.0),
+  ) as _i9.Future<double>);
 }
 
 /// A class which mocks [PluginWifiConnectService].
@@ -1581,13 +1839,13 @@ class MockPluginWifiConnectService extends _i1.Mock
   }
 
   @override
-  _i8.Future<String?> getCurrentSSID() => (super.noSuchMethod(
+  _i9.Future<String?> getCurrentSSID() => (super.noSuchMethod(
     Invocation.method(#getCurrentSSID, []),
-    returnValue: _i8.Future<String?>.value(),
-  ) as _i8.Future<String?>);
+    returnValue: _i9.Future<String?>.value(),
+  ) as _i9.Future<String?>);
 
   @override
-  _i8.Future<bool> connectToSecureNetworkByPrefix({
+  _i9.Future<bool> connectToSecureNetworkByPrefix({
     required String? prefix,
     required String? password,
     required bool? isWep,
@@ -1601,14 +1859,14 @@ class MockPluginWifiConnectService extends _i1.Mock
       #isWpa3: isWpa3,
       #saveNetwork: saveNetwork,
     }),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  _i8.Future<bool> disconnect() => (super.noSuchMethod(
+  _i9.Future<bool> disconnect() => (super.noSuchMethod(
     Invocation.method(#disconnect, []),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 }
 
 /// A class which mocks [PermissionService].
@@ -1620,19 +1878,19 @@ class MockPermissionService extends _i1.Mock implements _i3.PermissionService {
   }
 
   @override
-  _i8.Future<_i9.PermissionStatus> requestLocationPermission() =>
+  _i9.Future<_i10.PermissionStatus> requestLocationPermission() =>
       (super.noSuchMethod(
         Invocation.method(#requestLocationPermission, []),
-        returnValue: _i8.Future<_i9.PermissionStatus>.value(
-          _i9.PermissionStatus.denied,
+        returnValue: _i9.Future<_i10.PermissionStatus>.value(
+          _i10.PermissionStatus.denied,
         ),
-      ) as _i8.Future<_i9.PermissionStatus>);
+      ) as _i9.Future<_i10.PermissionStatus>);
 
   @override
-  _i8.Future<bool> getLocationPermission() => (super.noSuchMethod(
+  _i9.Future<bool> getLocationPermission() => (super.noSuchMethod(
     Invocation.method(#getLocationPermission, []),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 }
 
 /// A class which mocks [HotspotProvisioningFlowViewModel].
@@ -1663,13 +1921,13 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   ) as _i4.RobotPart);
 
   @override
-  _i7.PageController get pageController => (super.noSuchMethod(
+  _i8.PageController get pageController => (super.noSuchMethod(
     Invocation.getter(#pageController),
-    returnValue: _FakePageController_29(
+    returnValue: _FakePageController_33(
       this,
       Invocation.getter(#pageController),
     ),
-  ) as _i7.PageController);
+  ) as _i8.PageController);
 
   @override
   _i3.PluginWifiConnectService get pluginWifiConnectService =>
@@ -1706,7 +1964,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   _i3.HotspotCredentialsInputViewModel get hotspotCredentialsInputViewModel =>
       (super.noSuchMethod(
         Invocation.getter(#hotspotCredentialsInputViewModel),
-        returnValue: _FakeHotspotCredentialsInputViewModel_30(
+        returnValue: _FakeHotspotCredentialsInputViewModel_34(
           this,
           Invocation.getter(#hotspotCredentialsInputViewModel),
         ),
@@ -1716,7 +1974,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   _i3.NetworkSelectionViewModel get networkSelectionViewModel =>
       (super.noSuchMethod(
         Invocation.getter(#networkSelectionViewModel),
-        returnValue: _FakeNetworkSelectionViewModel_31(
+        returnValue: _FakeNetworkSelectionViewModel_35(
           this,
           Invocation.getter(#networkSelectionViewModel),
         ),
@@ -1725,7 +1983,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   @override
   _i3.PasswordInputViewModel get passwordInputViewModel => (super.noSuchMethod(
     Invocation.getter(#passwordInputViewModel),
-    returnValue: _FakePasswordInputViewModel_32(
+    returnValue: _FakePasswordInputViewModel_36(
       this,
       Invocation.getter(#passwordInputViewModel),
     ),
@@ -1734,7 +1992,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   @override
   _i3.ConfirmationViewModel get confirmationViewModel => (super.noSuchMethod(
     Invocation.getter(#confirmationViewModel),
-    returnValue: _FakeConfirmationViewModel_33(
+    returnValue: _FakeConfirmationViewModel_37(
       this,
       Invocation.getter(#confirmationViewModel),
     ),
@@ -1743,7 +2001,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   @override
   String get hotspotPrefix => (super.noSuchMethod(
     Invocation.getter(#hotspotPrefix),
-    returnValue: _i10.dummyValue<String>(
+    returnValue: _i11.dummyValue<String>(
       this,
       Invocation.getter(#hotspotPrefix),
     ),
@@ -1752,7 +2010,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   @override
   String get hotspotPassword => (super.noSuchMethod(
     Invocation.getter(#hotspotPassword),
-    returnValue: _i10.dummyValue<String>(
+    returnValue: _i11.dummyValue<String>(
       this,
       Invocation.getter(#hotspotPassword),
     ),
@@ -1825,12 +2083,12 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   );
 
   @override
-  _i8.Future<void> onPublicNetworkSelected(_i2.NetworkInfo? network) =>
+  _i9.Future<void> onPublicNetworkSelected(_i2.NetworkInfo? network) =>
       (super.noSuchMethod(
         Invocation.method(#onPublicNetworkSelected, [network]),
-        returnValue: _i8.Future<void>.value(),
-        returnValueForMissingStub: _i8.Future<void>.value(),
-      ) as _i8.Future<void>);
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
   void navigateToNextPage() => super.noSuchMethod(
@@ -1839,11 +2097,11 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   );
 
   @override
-  _i8.Future<void> resetConnectionState() => (super.noSuchMethod(
+  _i9.Future<void> resetConnectionState() => (super.noSuchMethod(
     Invocation.method(#resetConnectionState, []),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   void dispose() => super.noSuchMethod(
@@ -1852,13 +2110,13 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
   );
 
   @override
-  void addListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -1873,7 +2131,7 @@ class MockHotspotProvisioningFlowViewModel extends _i1.Mock
 /// A class which mocks [PageController].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockPageController extends _i1.Mock implements _i7.PageController {
+class MockPageController extends _i1.Mock implements _i8.PageController {
   MockPageController() {
     _i1.throwOnMissingStub(this);
   }
@@ -1907,10 +2165,10 @@ class MockPageController extends _i1.Mock implements _i7.PageController {
   ) as bool);
 
   @override
-  Iterable<_i7.ScrollPosition> get positions => (super.noSuchMethod(
+  Iterable<_i8.ScrollPosition> get positions => (super.noSuchMethod(
     Invocation.getter(#positions),
-    returnValue: <_i7.ScrollPosition>[],
-  ) as Iterable<_i7.ScrollPosition>);
+    returnValue: <_i8.ScrollPosition>[],
+  ) as Iterable<_i8.ScrollPosition>);
 
   @override
   bool get hasClients =>
@@ -1918,10 +2176,10 @@ class MockPageController extends _i1.Mock implements _i7.PageController {
           as bool);
 
   @override
-  _i7.ScrollPosition get position => (super.noSuchMethod(
+  _i8.ScrollPosition get position => (super.noSuchMethod(
     Invocation.getter(#position),
-    returnValue: _FakeScrollPosition_34(this, Invocation.getter(#position)),
-  ) as _i7.ScrollPosition);
+    returnValue: _FakeScrollPosition_38(this, Invocation.getter(#position)),
+  ) as _i8.ScrollPosition);
 
   @override
   double get offset =>
@@ -1934,19 +2192,19 @@ class MockPageController extends _i1.Mock implements _i7.PageController {
           as bool);
 
   @override
-  _i8.Future<void> animateToPage(
+  _i9.Future<void> animateToPage(
     int? page, {
     required Duration? duration,
-    required _i7.Curve? curve,
+    required _i8.Curve? curve,
   }) => (super.noSuchMethod(
     Invocation.method(
       #animateToPage,
       [page],
       {#duration: duration, #curve: curve},
     ),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   void jumpToPage(int? page) => super.noSuchMethod(
@@ -1955,58 +2213,58 @@ class MockPageController extends _i1.Mock implements _i7.PageController {
   );
 
   @override
-  _i8.Future<void> nextPage({
+  _i9.Future<void> nextPage({
     required Duration? duration,
-    required _i7.Curve? curve,
+    required _i8.Curve? curve,
   }) => (super.noSuchMethod(
     Invocation.method(#nextPage, [], {#duration: duration, #curve: curve}),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> previousPage({
+  _i9.Future<void> previousPage({
     required Duration? duration,
-    required _i7.Curve? curve,
+    required _i8.Curve? curve,
   }) => (super.noSuchMethod(
     Invocation.method(#previousPage, [], {#duration: duration, #curve: curve}),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i7.ScrollPosition createScrollPosition(
-    _i7.ScrollPhysics? physics,
-    _i7.ScrollContext? context,
-    _i7.ScrollPosition? oldPosition,
+  _i8.ScrollPosition createScrollPosition(
+    _i8.ScrollPhysics? physics,
+    _i8.ScrollContext? context,
+    _i8.ScrollPosition? oldPosition,
   ) => (super.noSuchMethod(
     Invocation.method(#createScrollPosition, [physics, context, oldPosition]),
-    returnValue: _FakeScrollPosition_34(
+    returnValue: _FakeScrollPosition_38(
       this,
       Invocation.method(#createScrollPosition, [physics, context, oldPosition]),
     ),
-  ) as _i7.ScrollPosition);
+  ) as _i8.ScrollPosition);
 
   @override
-  void attach(_i7.ScrollPosition? position) => super.noSuchMethod(
+  void attach(_i8.ScrollPosition? position) => super.noSuchMethod(
     Invocation.method(#attach, [position]),
     returnValueForMissingStub: null,
   );
 
   @override
-  _i8.Future<void> animateTo(
+  _i9.Future<void> animateTo(
     double? offset, {
     required Duration? duration,
-    required _i7.Curve? curve,
+    required _i8.Curve? curve,
   }) => (super.noSuchMethod(
     Invocation.method(
       #animateTo,
       [offset],
       {#duration: duration, #curve: curve},
     ),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   void jumpTo(double? value) => super.noSuchMethod(
@@ -2015,7 +2273,7 @@ class MockPageController extends _i1.Mock implements _i7.PageController {
   );
 
   @override
-  void detach(_i7.ScrollPosition? position) => super.noSuchMethod(
+  void detach(_i8.ScrollPosition? position) => super.noSuchMethod(
     Invocation.method(#detach, [position]),
     returnValueForMissingStub: null,
   );
@@ -2033,13 +2291,13 @@ class MockPageController extends _i1.Mock implements _i7.PageController {
   );
 
   @override
-  void addListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -2109,13 +2367,13 @@ class MockHotspotCredentialsInputViewModel extends _i1.Mock
   );
 
   @override
-  void addListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -2145,7 +2403,7 @@ class MockNetworkSelectionViewModel extends _i1.Mock
   @override
   _i3.HotspotProvisioningRepository get repository => (super.noSuchMethod(
     Invocation.getter(#repository),
-    returnValue: _FakeHotspotProvisioningRepository_35(
+    returnValue: _FakeHotspotProvisioningRepository_39(
       this,
       Invocation.getter(#repository),
     ),
@@ -2169,29 +2427,29 @@ class MockNetworkSelectionViewModel extends _i1.Mock
           as bool);
 
   @override
-  _i7.IconData signalToIcon(int? signal) => (super.noSuchMethod(
+  _i8.IconData signalToIcon(int? signal) => (super.noSuchMethod(
     Invocation.method(#signalToIcon, [signal]),
-    returnValue: _i10.dummyValue<_i7.IconData>(
+    returnValue: _i11.dummyValue<_i8.IconData>(
       this,
       Invocation.method(#signalToIcon, [signal]),
     ),
-  ) as _i7.IconData);
+  ) as _i8.IconData);
 
   @override
-  _i7.IconData securityToIcon(String? security) => (super.noSuchMethod(
+  _i8.IconData securityToIcon(String? security) => (super.noSuchMethod(
     Invocation.method(#securityToIcon, [security]),
-    returnValue: _i10.dummyValue<_i7.IconData>(
+    returnValue: _i11.dummyValue<_i8.IconData>(
       this,
       Invocation.method(#securityToIcon, [security]),
     ),
-  ) as _i7.IconData);
+  ) as _i8.IconData);
 
   @override
-  _i8.Future<void> getNetworks({bool? refresh = false}) => (super.noSuchMethod(
+  _i9.Future<void> getNetworks({bool? refresh = false}) => (super.noSuchMethod(
     Invocation.method(#getNetworks, [], {#refresh: refresh}),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   void setLoadingNetworks(bool? value) => super.noSuchMethod(
@@ -2207,13 +2465,13 @@ class MockNetworkSelectionViewModel extends _i1.Mock
       );
 
   @override
-  void addListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -2241,22 +2499,22 @@ class MockPasswordInputViewModel extends _i1.Mock
   }
 
   @override
-  _i7.TextEditingController get passwordController => (super.noSuchMethod(
+  _i8.TextEditingController get passwordController => (super.noSuchMethod(
     Invocation.getter(#passwordController),
-    returnValue: _FakeTextEditingController_36(
+    returnValue: _FakeTextEditingController_40(
       this,
       Invocation.getter(#passwordController),
     ),
-  ) as _i7.TextEditingController);
+  ) as _i8.TextEditingController);
 
   @override
-  _i7.TextEditingController get ssidController => (super.noSuchMethod(
+  _i8.TextEditingController get ssidController => (super.noSuchMethod(
     Invocation.getter(#ssidController),
-    returnValue: _FakeTextEditingController_36(
+    returnValue: _FakeTextEditingController_40(
       this,
       Invocation.getter(#ssidController),
     ),
-  ) as _i7.TextEditingController);
+  ) as _i8.TextEditingController);
 
   @override
   bool get obscureText =>
@@ -2283,7 +2541,7 @@ class MockPasswordInputViewModel extends _i1.Mock
   @override
   _i3.HotspotProvisioningRepository get repository => (super.noSuchMethod(
     Invocation.getter(#repository),
-    returnValue: _FakeHotspotProvisioningRepository_35(
+    returnValue: _FakeHotspotProvisioningRepository_39(
       this,
       Invocation.getter(#repository),
     ),
@@ -2337,20 +2595,20 @@ class MockPasswordInputViewModel extends _i1.Mock
   );
 
   @override
-  _i8.Future<void> submitCredentials() => (super.noSuchMethod(
+  _i9.Future<void> submitCredentials() => (super.noSuchMethod(
     Invocation.method(#submitCredentials, []),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  void addListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void addListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#addListener, [listener]),
     returnValueForMissingStub: null,
   );
 
   @override
-  void removeListener(_i13.VoidCallback? listener) => super.noSuchMethod(
+  void removeListener(_i14.VoidCallback? listener) => super.noSuchMethod(
     Invocation.method(#removeListener, [listener]),
     returnValueForMissingStub: null,
   );
@@ -2372,10 +2630,10 @@ class MockConfirmationViewModel extends _i1.Mock
   }
 
   @override
-  _i8.Stream<_i3.MachineStatus> get machineStatusStream => (super.noSuchMethod(
+  _i9.Stream<_i3.MachineStatus> get machineStatusStream => (super.noSuchMethod(
     Invocation.getter(#machineStatusStream),
-    returnValue: _i8.Stream<_i3.MachineStatus>.empty(),
-  ) as _i8.Stream<_i3.MachineStatus>);
+    returnValue: _i9.Stream<_i3.MachineStatus>.empty(),
+  ) as _i9.Stream<_i3.MachineStatus>);
 
   @override
   int get secondsLoading =>
@@ -2401,7 +2659,7 @@ class MockConfirmationViewModel extends _i1.Mock
   ) as bool);
 
   @override
-  set timer(_i8.Timer? value) => super.noSuchMethod(
+  set timer(_i9.Timer? value) => super.noSuchMethod(
     Invocation.setter(#timer, value),
     returnValueForMissingStub: null,
   );
@@ -2413,24 +2671,24 @@ class MockConfirmationViewModel extends _i1.Mock
   );
 
   @override
-  _i8.Future<bool> disconnectFromHotspot() => (super.noSuchMethod(
+  _i9.Future<bool> disconnectFromHotspot() => (super.noSuchMethod(
     Invocation.method(#disconnectFromHotspot, []),
-    returnValue: _i8.Future<bool>.value(false),
-  ) as _i8.Future<bool>);
+    returnValue: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  _i8.Future<void> performFragmentOverride() => (super.noSuchMethod(
+  _i9.Future<void> performFragmentOverride() => (super.noSuchMethod(
     Invocation.method(#performFragmentOverride, []),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
-  _i8.Future<void> applyRobotConfig() => (super.noSuchMethod(
+  _i9.Future<void> applyRobotConfig() => (super.noSuchMethod(
     Invocation.method(#applyRobotConfig, []),
-    returnValue: _i8.Future<void>.value(),
-    returnValueForMissingStub: _i8.Future<void>.value(),
-  ) as _i8.Future<void>);
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   void dispose() => super.noSuchMethod(
