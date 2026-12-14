@@ -19,7 +19,6 @@ This flow demonstrates how to connect a **new robot** to the Viam platform for t
 - Creates a new robot instance in your Viam organization
 - Initiates the hotspot provisioning flow to establish the initial connection
 - Guides the user through the connection process
-<img src="../../screenshots/provisioning_demo.gif" width="250" alt="Provisioning Flow">
 
 ### 2. Reconnect an existing machine
 This flow demonstrates how to **reconnect an existing robot** to a new wifi network. The process:
@@ -27,7 +26,6 @@ This flow demonstrates how to **reconnect an existing robot** to a new wifi netw
 - Shows their current connection status (online/offline/awaiting setup)
 - Allows you to select any robot and initiate the reconnection process
 - Uses the same hotspot provisioning flow but with an existing robot instance
-<img src="../../screenshots/reconnect_demo.gif" width="250" alt="Re-provisioning Flow">
 
 ### 3. Replace hardware
 This flow demonstrates how to **replace hardware** while preserving the robot's configuration. The process:

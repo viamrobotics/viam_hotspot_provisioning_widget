@@ -2,20 +2,14 @@ part of '../../../../../viam_flutter_hotspot_provisioning_widget.dart';
 
 class ConfirmationViewModel {
   ConfirmationViewModel({
-    required HotspotProvisioningRepository repository,
-    required Robot robot,
-    required RobotPart mainPart,
-    required String? fragmentId,
-    required bool overrideFragment,
-    required bool replaceHardware,
-    Map<String, dynamic>? robotConfig,
-  })  : _repository = repository,
-        _robot = robot,
-        _mainPart = mainPart,
-        _fragmentId = fragmentId,
-        _overrideFragment = overrideFragment,
-        _replaceHardware = replaceHardware,
-        _robotConfig = robotConfig;
+    required this._repository,
+    required this._robot,
+    required this._mainPart,
+    required this._fragmentId,
+    required this._overrideFragment,
+    required this._replaceHardware,
+    this._robotConfig,
+  });
 
   final HotspotProvisioningRepository _repository;
   final Robot _robot;
