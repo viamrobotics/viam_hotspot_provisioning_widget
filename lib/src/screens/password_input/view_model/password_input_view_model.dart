@@ -13,14 +13,11 @@ class PasswordInputViewModel extends ChangeNotifier {
   String? _fragmentIdToWrite;
 
   PasswordInputViewModel({
-    required HotspotProvisioningRepository repository,
-    required RobotPart mainPart,
-    required String? fragmentId,
-    required Function(String? fragmentId) onPasswordSubmitted,
-  })  : _repository = repository,
-        _mainPart = mainPart,
-        _fragmentId = fragmentId,
-        _onPasswordSubmitted = onPasswordSubmitted {
+    required this._repository,
+    required this._mainPart,
+    required this._fragmentId,
+    required this._onPasswordSubmitted,
+  }) {
     // Set up text field listeners
     _passwordController.addListener(notifyListeners);
     _ssidController.addListener(notifyListeners);

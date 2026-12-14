@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_wifi_connect/plugin_wifi_connect.dart';
 import 'package:provider/provider.dart';
 import 'package:viam_sdk/protos/app/app.dart';
@@ -10,7 +10,7 @@ import 'package:viam_sdk/viam_sdk.dart';
 import 'package:permission_handler/permission_handler.dart' as ph;
 
 import 'package:pub_semver/pub_semver.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_platform_widgets/flutter_platform_widgets.dart';
 
 export 'package:viam_sdk/viam_sdk.dart' hide Permission;

@@ -13,12 +13,11 @@ class ConnectHotspotPrefixViewModel extends ChangeNotifier {
   bool _connectedToHotspot = false;
 
   ConnectHotspotPrefixViewModel({
-    required String hotspotPrefix,
-    required String hotspotPassword,
+    required this._hotspotPrefix,
+    required this._hotspotPassword,
     required this.onNavigateToNetworkSelection,
     required this.repository,
-  })  : _hotspotPrefix = hotspotPrefix,
-        _hotspotPassword = hotspotPassword;
+  });
 
   String get hotspotPrefix => _hotspotPrefix;
   String get hotspotPassword => _hotspotPassword;
